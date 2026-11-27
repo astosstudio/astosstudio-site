@@ -202,6 +202,10 @@ main > .crumbs:first-child { margin-top: clamp(1.5rem, 3vw, 2.25rem); }
 .g-store svg { width: 1.5rem; height: 1.5rem; color: var(--muted); flex: none; }
 .g-store small { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .g-store b { display: block; line-height: 1.2; }
+a.g-store { color: inherit; text-decoration: none; transition: border-color 0.15s, background-color 0.15s; }
+.g-store.live { border-color: rgba(63, 224, 255, 0.5); background: rgba(63, 224, 255, 0.08); }
+.g-store.live svg, .g-store.live small { color: var(--cyan, #3FE0FF); }
+a.g-store:hover, a.g-store:focus-visible { border-color: var(--cyan, #3FE0FF); background: rgba(63, 224, 255, 0.15); }
 .g-art { display: block; width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--line); }
 .g-stats { list-style: none; padding: 0; margin: clamp(2.5rem, 5vw, 4rem) 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
 .g-stats li { margin: 0; padding: 1.2rem 1.3rem; background: var(--raised); border: 1px solid var(--line); border-radius: 18px; }

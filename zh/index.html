@@ -38,7 +38,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.astosstudio.com/#org","name":"AstosStudio","alternateName":["Astos Studio","astos studio"],"url":"https://www.astosstudio.com/","logo":"https://www.astosstudio.com/apple-touch-icon.png","email":"support@astosstudio.com","sameAs":["https://www.instagram.com/astosstudio/","https://www.facebook.com/profile.php?id=61595903116816"]},{"@type":"WebSite","@id":"https://www.astosstudio.com/#site","url":"https://www.astosstudio.com/","name":"AstosStudio","alternateName":"Astos Studio","publisher":{"@id":"https://www.astosstudio.com/#org"},"inLanguage":"zh-Hans"},{"@type":"VideoGame","name":"Mob Holdout: Mafia Defense","alternateName":"Mob Holdout","url":"https://www.astosstudio.com/zh/mob-holdout/","description":"守住你的街道，建设你的城市，突袭对手的庄园。招募传奇卡波，带领家族闯荡霓虹闪烁的黑帮世界。","genre":["Strategy","Tower defense"],"gamePlatform":["iOS","Android"],"applicationCategory":"Game","operatingSystem":"iOS, Android","image":"https://www.astosstudio.com/assets/mh/icon.png","author":{"@id":"https://www.astosstudio.com/#org"},"publisher":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Daily Puzzle Club","description":"每天三道逻辑谜题：Binairo、Queens 和 Nonogram。所有人都是同一套题，而且没有广告。","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Rocket Rain","description":"堡垒对堡垒。让一枚火箭穿过正确的门，看它化作一场风暴，摧毁敌人的城堡。","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Kermis Jackpot","description":"把游乐场的推币机装进口袋。让硬币穿过奖励门，转动老虎机，赢取游乐场皇冠。","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.astosstudio.com/#org","name":"AstosStudio","alternateName":["Astos Studio","astos studio"],"url":"https://www.astosstudio.com/","logo":"https://www.astosstudio.com/apple-touch-icon.png","email":"support@astosstudio.com","sameAs":["https://www.instagram.com/astosstudio/","https://www.facebook.com/profile.php?id=61595903116816"]},{"@type":"WebSite","@id":"https://www.astosstudio.com/#site","url":"https://www.astosstudio.com/","name":"AstosStudio","alternateName":"Astos Studio","publisher":{"@id":"https://www.astosstudio.com/#org"},"inLanguage":"zh-Hans"},{"@type":"VideoGame","name":"Mob Holdout: Mafia Defense","alternateName":"Mob Holdout","url":"https://www.astosstudio.com/zh/mob-holdout/","description":"守住你的街道，建设你的城市，突袭对手的庄园。招募传奇卡波，带领家族闯荡霓虹闪烁的黑帮世界。","genre":["Strategy","Tower defense"],"gamePlatform":["iOS","Android"],"applicationCategory":"Game","operatingSystem":"iOS, Android","installUrl":"https://apps.apple.com/app/id6835410212","image":"https://www.astosstudio.com/assets/mh/icon.png","author":{"@id":"https://www.astosstudio.com/#org"},"publisher":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Daily Puzzle Club","description":"每天三道逻辑谜题：Binairo、Queens 和 Nonogram。所有人都是同一套题，而且没有广告。","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Rocket Rain","description":"堡垒对堡垒。让一枚火箭穿过正确的门，看它化作一场风暴，摧毁敌人的城堡。","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Kermis Jackpot","description":"把游乐场的推币机装进口袋。让硬币穿过奖励门，转动老虎机，赢取游乐场皇冠。","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}}]}</script>
 <style>
 /* Archivo (SIL Open Font License), self-hosted: no requests to Google, so no visitor data leaves this site */
 @font-face {
@@ -186,6 +186,10 @@ p { margin: 0; }
 .store svg { width: 1.7rem; height: 1.7rem; flex: none; }
 .store small { display: block; font-size: 0.74rem; font-weight: 600; color: var(--muted); line-height: 1.2; }
 .store b { display: block; font-size: 1.08rem; font-stretch: 108%; line-height: 1.25; }
+a.store { color: inherit; text-decoration: none; transition: border-color 0.15s, background-color 0.15s; }
+.store.live { border-color: rgba(63, 224, 255, 0.5); background: rgba(63, 224, 255, 0.08); }
+.store.live svg, .store.live small { color: var(--cyan); }
+a.store:hover, a.store:focus-visible { border-color: var(--cyan); background: rgba(63, 224, 255, 0.15); }
 
 .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0 0 clamp(2.5rem, 5vw, 3.5rem); padding: 0; list-style: none; border: 1px solid var(--line); border-radius: var(--r); background: rgba(17, 24, 51, 0.55); }
 .stats li { padding: 1.3rem 1.5rem; border-left: 1px solid var(--line); }
@@ -375,7 +379,7 @@ footer .mark { color: var(--ink); }
         </p>
         <a class="featured" href="/zh/mob-holdout/">
           <img src="/assets/mh/icon.webp" width="256" height="256" alt="">
-          <span><small>我们的首款作品</small><b>Mob Holdout: Mafia Defense</b><span>即将上线 · App Store · Google Play</span></span>
+          <span><small>我们的首款作品</small><b>Mob Holdout: Mafia Defense</b><span>App Store · 即将上线：Google Play</span></span>
           <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l6 6-6 6"/></svg>
         </a>
       </div>
@@ -400,7 +404,7 @@ footer .mark { color: var(--ink); }
           <p class="pitch">Mob Holdout 是一款节奏明快、霓虹闪烁的防守游戏。在城墙后操控炮塔，选对升级，在匪徒、装甲卡车和黑帮首领冲破防线之前，把一波又一波敌人拦下。</p>
         </div>
         <div class="stores">
-          <div class="store"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><small>即将上线</small><b>App Store</b></span></div>
+          <a class="store live" href="https://apps.apple.com/app/id6835410212"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><small>现已上架</small><b>App Store</b></span></a>
           <div class="store"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><small>即将上线</small><b>Google Play</b></span></div>
         </div>
       </div>

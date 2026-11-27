@@ -38,7 +38,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.astosstudio.com/#org","name":"AstosStudio","alternateName":["Astos Studio","astos studio"],"url":"https://www.astosstudio.com/","logo":"https://www.astosstudio.com/apple-touch-icon.png","email":"support@astosstudio.com","sameAs":["https://www.instagram.com/astosstudio/","https://www.facebook.com/profile.php?id=61595903116816"]},{"@type":"WebSite","@id":"https://www.astosstudio.com/#site","url":"https://www.astosstudio.com/","name":"AstosStudio","alternateName":"Astos Studio","publisher":{"@id":"https://www.astosstudio.com/#org"},"inLanguage":"no"},{"@type":"VideoGame","name":"Mob Holdout: Mafia Defense","alternateName":"Mob Holdout","url":"https://www.astosstudio.com/no/mob-holdout/","description":"Forsvar gaten din, bygg byen din og ran rivalenes gods. Rekrutter legendariske capoer, og led familien din i en mafiaverden av neon.","genre":["Strategy","Tower defense"],"gamePlatform":["iOS","Android"],"applicationCategory":"Game","operatingSystem":"iOS, Android","image":"https://www.astosstudio.com/assets/mh/icon.png","author":{"@id":"https://www.astosstudio.com/#org"},"publisher":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Daily Puzzle Club","description":"Tre logikkoppgaver hver dag: Binairo, Queens og Nonogram. Det samme settet for alle, og ingen reklame.","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Rocket Rain","description":"Festning mot festning. Skyt én rakett gjennom riktig port, se den bli til en storm og knus fiendens borg.","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Kermis Jackpot","description":"Tivoliets myntskyver, i lomma. Slipp mynter gjennom bonusporten, snurr spilleautomaten og jakt på Tivolikronen.","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.astosstudio.com/#org","name":"AstosStudio","alternateName":["Astos Studio","astos studio"],"url":"https://www.astosstudio.com/","logo":"https://www.astosstudio.com/apple-touch-icon.png","email":"support@astosstudio.com","sameAs":["https://www.instagram.com/astosstudio/","https://www.facebook.com/profile.php?id=61595903116816"]},{"@type":"WebSite","@id":"https://www.astosstudio.com/#site","url":"https://www.astosstudio.com/","name":"AstosStudio","alternateName":"Astos Studio","publisher":{"@id":"https://www.astosstudio.com/#org"},"inLanguage":"no"},{"@type":"VideoGame","name":"Mob Holdout: Mafia Defense","alternateName":"Mob Holdout","url":"https://www.astosstudio.com/no/mob-holdout/","description":"Forsvar gaten din, bygg byen din og ran rivalenes gods. Rekrutter legendariske capoer, og led familien din i en mafiaverden av neon.","genre":["Strategy","Tower defense"],"gamePlatform":["iOS","Android"],"applicationCategory":"Game","operatingSystem":"iOS, Android","installUrl":"https://apps.apple.com/app/id6835410212","image":"https://www.astosstudio.com/assets/mh/icon.png","author":{"@id":"https://www.astosstudio.com/#org"},"publisher":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Daily Puzzle Club","description":"Tre logikkoppgaver hver dag: Binairo, Queens og Nonogram. Det samme settet for alle, og ingen reklame.","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Rocket Rain","description":"Festning mot festning. Skyt én rakett gjennom riktig port, se den bli til en storm og knus fiendens borg.","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Kermis Jackpot","description":"Tivoliets myntskyver, i lomma. Slipp mynter gjennom bonusporten, snurr spilleautomaten og jakt på Tivolikronen.","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}}]}</script>
 <style>
 /* Archivo (SIL Open Font License), self-hosted: no requests to Google, so no visitor data leaves this site */
 @font-face {
@@ -186,6 +186,10 @@ p { margin: 0; }
 .store svg { width: 1.7rem; height: 1.7rem; flex: none; }
 .store small { display: block; font-size: 0.74rem; font-weight: 600; color: var(--muted); line-height: 1.2; }
 .store b { display: block; font-size: 1.08rem; font-stretch: 108%; line-height: 1.25; }
+a.store { color: inherit; text-decoration: none; transition: border-color 0.15s, background-color 0.15s; }
+.store.live { border-color: rgba(63, 224, 255, 0.5); background: rgba(63, 224, 255, 0.08); }
+.store.live svg, .store.live small { color: var(--cyan); }
+a.store:hover, a.store:focus-visible { border-color: var(--cyan); background: rgba(63, 224, 255, 0.15); }
 
 .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0 0 clamp(2.5rem, 5vw, 3.5rem); padding: 0; list-style: none; border: 1px solid var(--line); border-radius: var(--r); background: rgba(17, 24, 51, 0.55); }
 .stats li { padding: 1.3rem 1.5rem; border-left: 1px solid var(--line); }
@@ -375,7 +379,7 @@ footer .mark { color: var(--ink); }
         </p>
         <a class="featured" href="/no/mob-holdout/">
           <img src="/assets/mh/icon.webp" width="256" height="256" alt="">
-          <span><small>Vår første lansering</small><b>Mob Holdout: Mafia Defense</b><span>Kommer snart · App Store · Google Play</span></span>
+          <span><small>Vår første lansering</small><b>Mob Holdout: Mafia Defense</b><span>App Store · Kommer snart: Google Play</span></span>
           <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l6 6-6 6"/></svg>
         </a>
       </div>
@@ -400,7 +404,7 @@ footer .mark { color: var(--ink); }
           <p class="pitch">Mob Holdout er et raskt forsvarsspill badet i neon. Bemann kanonen bak muren din, velg de riktige oppgraderingene og stopp bølge etter bølge av gangstere, pansrede lastebiler og mafiabosser før de bryter gjennom.</p>
         </div>
         <div class="stores">
-          <div class="store"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><small>Kommer snart</small><b>App Store</b></span></div>
+          <a class="store live" href="https://apps.apple.com/app/id6835410212"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><small>Tilgjengelig nå</small><b>App Store</b></span></a>
           <div class="store"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><small>Kommer snart</small><b>Google Play</b></span></div>
         </div>
       </div>

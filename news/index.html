@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://www.astosstudio.com/news/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://www.astosstudio.com/assets/news/mob-holdout-beginners-guide.jpg">
+<meta property="og:image" content="https://www.astosstudio.com/assets/news/daily-challenge-update.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,9 +23,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.astosstudio.com/"},{"@type":"ListItem","position":2,"name":"News","item":"https://www.astosstudio.com/news/"}]},{"@context":"https://schema.org","@type":"Blog","name":"AstosStudio News","url":"https://www.astosstudio.com/news/","inLanguage":"en","publisher":{"@type":"Organization","name":"AstosStudio","alternateName":"Astos Studio","url":"https://www.astosstudio.com/","logo":{"@type":"ImageObject","url":"https://www.astosstudio.com/apple-touch-icon.png"}},"blogPost":[{"@type":"BlogPosting","headline":"Mob Holdout beginner’s guide: 10 tips for your first week","url":"https://www.astosstudio.com/news/mob-holdout-beginners-guide/","datePublished":"2026-12-03","image":"https://www.astosstudio.com/assets/news/mob-holdout-beginners-guide.jpg"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.astosstudio.com/"},{"@type":"ListItem","position":2,"name":"News","item":"https://www.astosstudio.com/news/"}]},{"@context":"https://schema.org","@type":"Blog","name":"AstosStudio News","url":"https://www.astosstudio.com/news/","inLanguage":"en","publisher":{"@type":"Organization","name":"AstosStudio","alternateName":"Astos Studio","url":"https://www.astosstudio.com/","logo":{"@type":"ImageObject","url":"https://www.astosstudio.com/apple-touch-icon.png"}},"blogPost":[{"@type":"BlogPosting","headline":"The daily challenge now takes about four minutes","url":"https://www.astosstudio.com/news/daily-challenge-update/","datePublished":"2026-12-03","image":"https://www.astosstudio.com/assets/news/daily-challenge-update.jpg"},{"@type":"BlogPosting","headline":"City raids explained: outposts, stars and shields","url":"https://www.astosstudio.com/news/city-raids-explained/","datePublished":"2026-12-03","image":"https://www.astosstudio.com/assets/news/city-raids-explained.jpg"},{"@type":"BlogPosting","headline":"Meet the Capos: eight lieutenants and their super attacks","url":"https://www.astosstudio.com/news/meet-the-capos/","datePublished":"2026-12-03","image":"https://www.astosstudio.com/assets/news/meet-the-capos.jpg"},{"@type":"BlogPosting","headline":"Mob Holdout beginner’s guide: 10 tips for your first week","url":"https://www.astosstudio.com/news/mob-holdout-beginners-guide/","datePublished":"2026-12-03","image":"https://www.astosstudio.com/assets/news/mob-holdout-beginners-guide.jpg"},{"@type":"BlogPosting","headline":"Behind the scenes: making Mob Holdout","url":"https://www.astosstudio.com/news/behind-the-scenes-mob-holdout/","datePublished":"2026-12-03","image":"https://www.astosstudio.com/assets/news/behind-the-scenes-mob-holdout.jpg"}]}]</script>
 <style>
 .news article { max-width: 46rem; }
+.news h1, .news h2, .news h3 { -webkit-hyphens: manual; hyphens: manual; overflow-wrap: break-word; }
 .news .kicker { margin: 1.25rem 0 0.6rem; color: var(--cyan, #3FE0FF); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
 .news .hero-art { display: block; width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--line); margin: 1.75rem 0 0.5rem; }
 .news .toc { margin: 2rem 0 0; padding: 1.2rem 1.4rem; background: var(--raised); border: 1px solid var(--line); border-radius: 16px; }
@@ -37,8 +38,20 @@
 .news h2 .n { color: var(--cyan, #3FE0FF); margin-right: 0.4rem; }
 .news figure.shot { float: right; width: 12rem; margin: 0.4rem 0 1rem 1.75rem; }
 .news figure.shot img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); }
+.news figure.shot.fig img { border: 0; border-radius: 0; }
 .news figure.shot figcaption { margin-top: 0.5rem; font-size: 0.85rem; line-height: 1.35; color: var(--muted); }
 .news h2.cl { clear: both; }
+.news ul.bul { margin: 0 0 1rem; padding-left: 1.25rem; display: grid; gap: 0.45rem; }
+.news .capos { clear: both; display: grid; gap: 1rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.news .capo { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 0 1.25rem; align-items: start; padding: 1rem 1.1rem; background: var(--raised); border: 1px solid var(--line); border-radius: 18px; }
+.news .capo img { display: block; width: 100%; height: auto; border-radius: 14px; background: radial-gradient(circle at 50% 45%, rgba(63, 224, 255, 0.16), transparent 70%); }
+.news .capo h3 { margin: 0.15rem 0 0.1rem; font-size: 1.3rem; }
+.news .capo .role { margin: 0 0 0.5rem; color: var(--muted); font-size: 0.9rem; }
+.news .capo .role b { font-weight: 700; }
+.news .capo .rare { color: #3FE0FF; }
+.news .capo .epic { color: #B79CFF; }
+.news .capo .leg { color: #FFC23D; }
+.news .capo p { margin: 0.4rem 0 0; }
 .news .get { clear: both; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.25rem; margin: 3rem 0 0; padding: 1.4rem 1.5rem; background: var(--raised); border: 1px solid var(--line); border-radius: 20px; }
 .news .get img { width: 64px; height: 64px; border-radius: 15px; flex: none; }
 .news .get > div:not(.g-stores) { flex: 1 1 14rem; }
@@ -46,6 +59,12 @@
 .news .get b { display: block; font-size: 1.1rem; }
 .news .get p { margin: 0.2rem 0 0; color: var(--muted); }
 .news .more { margin-top: 1.5rem; color: var(--muted); }
+.news .rel { margin: 2.5rem 0 0; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.news .rel h2 { margin: 0 0 0.9rem; font-size: 1.2rem; }
+.news .rel ul { display: grid; gap: 0.6rem; margin: 0; padding: 0; list-style: none; }
+.news .rel a { text-decoration: none; }
+.news .rel a:hover { text-decoration: underline; }
+.news .rel small { display: block; color: var(--cyan, #3FE0FF); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
 .news .list { display: grid; gap: 1.25rem; margin: 2rem 0 0; padding: 0; list-style: none; max-width: 60rem; }
 .news .post { display: grid; grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: 1.25rem 1.5rem; align-items: center; padding: 1rem; background: var(--raised); border: 1px solid var(--line); border-radius: 20px; }
 .news .post img { display: block; width: 100%; height: auto; border-radius: 14px; }
@@ -57,6 +76,9 @@
 @media (max-width: 720px) {
   .news figure.shot { float: none; width: min(15rem, 70%); margin: 1.25rem auto; }
   .news .post { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  .news .capo { grid-template-columns: 5.5rem minmax(0, 1fr); gap: 0 0.9rem; padding: 0.9rem; }
 }
 </style>
 </head>
@@ -77,7 +99,11 @@
   <h1 style="margin-top:1.25rem">News</h1>
   <p class="lead" style="max-width:44ch;color:var(--muted);font-size:1.2rem;margin:0">Guides, updates and behind the scenes from AstosStudio.</p>
   <ul class="list">
-    <li class="post"><a href="/news/mob-holdout-beginners-guide/" tabindex="-1" aria-hidden="true"><img src="/assets/press/t-keyart.webp" width="1600" height="781" alt=""></a><div><p class="kicker">Guide · <time datetime="2026-12-03">3 December 2026</time></p><h2><a href="/news/mob-holdout-beginners-guide/">Mob Holdout beginner’s guide: 10 tips for your first week</a></h2><p>Mob Holdout: Mafia Defense is a neon mafia defense game: one turret, one wall and rival families coming down your street. These ten tips help you through your first week, from your first battle to your first raid.</p></div></li>
+    <li class="post"><a href="/news/daily-challenge-update/" tabindex="-1" aria-hidden="true"><img src="/assets/news/daily-challenge-update.webp" width="1600" height="840" alt=""></a><div><p class="kicker">Update · <time datetime="2026-12-03">3 December 2026</time></p><h2><a href="/news/daily-challenge-update/">The daily challenge now takes about four minutes</a></h2><p>The daily challenge in Mob Holdout: Mafia Defense used to take twenty minutes or more. Since update 0.20 it has no waves: one endless stream of enemies, a threat level that keeps rising, and a run that usually lasts three to five minutes.</p></div></li>
+    <li class="post"><a href="/news/city-raids-explained/" tabindex="-1" aria-hidden="true"><img src="/assets/news/city-raids-explained.webp" width="1600" height="840" alt=""></a><div><p class="kicker">Guide · <time datetime="2026-12-03">3 December 2026</time></p><h2><a href="/news/city-raids-explained/">City raids explained: outposts, stars and shields</a></h2><p>In a city raid you break into the estate of a rival family and take the loot. This guide explains how it works, from picking your squad to the shield you get after someone raids you.</p></div></li>
+    <li class="post"><a href="/news/meet-the-capos/" tabindex="-1" aria-hidden="true"><img src="/assets/news/meet-the-capos.webp" width="1600" height="840" alt="" loading="lazy"></a><div><p class="kicker">Guide · <time datetime="2026-12-03">3 December 2026</time></p><h2><a href="/news/meet-the-capos/">Meet the Capos: eight lieutenants and their super attacks</a></h2><p>Capos are your lieutenants. One fights at your side, and when the Capo’s portrait is charged, a tap unleashes a super attack. Here are all eight, and how to make them stronger.</p></div></li>
+    <li class="post"><a href="/news/mob-holdout-beginners-guide/" tabindex="-1" aria-hidden="true"><img src="/assets/press/t-keyart.webp" width="1600" height="781" alt="" loading="lazy"></a><div><p class="kicker">Guide · <time datetime="2026-12-03">3 December 2026</time></p><h2><a href="/news/mob-holdout-beginners-guide/">Mob Holdout beginner’s guide: 10 tips for your first week</a></h2><p>Mob Holdout: Mafia Defense is a neon mafia defense game: one turret, one wall and rival families coming down your street. These ten tips help you through your first week, from your first battle to your first raid.</p></div></li>
+    <li class="post"><a href="/news/behind-the-scenes-mob-holdout/" tabindex="-1" aria-hidden="true"><img src="/assets/news/behind-the-scenes-mob-holdout.webp" width="1600" height="840" alt="" loading="lazy"></a><div><p class="kicker">Studio · <time datetime="2026-12-03">3 December 2026</time></p><h2><a href="/news/behind-the-scenes-mob-holdout/">Behind the scenes: making Mob Holdout</a></h2><p>Mob Holdout: Mafia Defense is the first game from AstosStudio, a small independent studio in the Netherlands. A look behind the scenes: where the name comes from, why everything glows, and the choices we made along the way.</p></div></li>
   </ul>
   <p class="more" style="margin-top:2rem;color:var(--muted)">Looking for what changed in the game? Read the <a href="/patch-notes/">patch notes</a>.</p>
 </main>

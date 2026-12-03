@@ -27,6 +27,7 @@
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.astosstudio.com/"},{"@type":"ListItem","position":2,"name":"News","item":"https://www.astosstudio.com/news/"},{"@type":"ListItem","position":3,"name":"Beginner’s guide","item":"https://www.astosstudio.com/news/mob-holdout-beginners-guide/"}]},{"@context":"https://schema.org","@type":"Article","headline":"Mob Holdout beginner’s guide: 10 tips for your first week","description":"New to Mob Holdout: Mafia Defense? Ten tips for your first week: targets, upgrades and evolutions, your estate, three stars, win streaks, city raids, Capos and families.","url":"https://www.astosstudio.com/news/mob-holdout-beginners-guide/","mainEntityOfPage":"https://www.astosstudio.com/news/mob-holdout-beginners-guide/","inLanguage":"en","datePublished":"2026-12-03","dateModified":"2026-12-03","image":["https://www.astosstudio.com/assets/news/mob-holdout-beginners-guide.jpg"],"author":{"@type":"Organization","name":"AstosStudio","alternateName":"Astos Studio","url":"https://www.astosstudio.com/","logo":{"@type":"ImageObject","url":"https://www.astosstudio.com/apple-touch-icon.png"}},"publisher":{"@type":"Organization","name":"AstosStudio","alternateName":"Astos Studio","url":"https://www.astosstudio.com/","logo":{"@type":"ImageObject","url":"https://www.astosstudio.com/apple-touch-icon.png"}},"about":{"@type":"VideoGame","name":"Mob Holdout: Mafia Defense","url":"https://www.astosstudio.com/mob-holdout/"}}]</script>
 <style>
 .news article { max-width: 46rem; }
+.news h1, .news h2, .news h3 { -webkit-hyphens: manual; hyphens: manual; overflow-wrap: break-word; }
 .news .kicker { margin: 1.25rem 0 0.6rem; color: var(--cyan, #3FE0FF); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
 .news .hero-art { display: block; width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--line); margin: 1.75rem 0 0.5rem; }
 .news .toc { margin: 2rem 0 0; padding: 1.2rem 1.4rem; background: var(--raised); border: 1px solid var(--line); border-radius: 16px; }
@@ -38,8 +39,20 @@
 .news h2 .n { color: var(--cyan, #3FE0FF); margin-right: 0.4rem; }
 .news figure.shot { float: right; width: 12rem; margin: 0.4rem 0 1rem 1.75rem; }
 .news figure.shot img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); }
+.news figure.shot.fig img { border: 0; border-radius: 0; }
 .news figure.shot figcaption { margin-top: 0.5rem; font-size: 0.85rem; line-height: 1.35; color: var(--muted); }
 .news h2.cl { clear: both; }
+.news ul.bul { margin: 0 0 1rem; padding-left: 1.25rem; display: grid; gap: 0.45rem; }
+.news .capos { clear: both; display: grid; gap: 1rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.news .capo { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 0 1.25rem; align-items: start; padding: 1rem 1.1rem; background: var(--raised); border: 1px solid var(--line); border-radius: 18px; }
+.news .capo img { display: block; width: 100%; height: auto; border-radius: 14px; background: radial-gradient(circle at 50% 45%, rgba(63, 224, 255, 0.16), transparent 70%); }
+.news .capo h3 { margin: 0.15rem 0 0.1rem; font-size: 1.3rem; }
+.news .capo .role { margin: 0 0 0.5rem; color: var(--muted); font-size: 0.9rem; }
+.news .capo .role b { font-weight: 700; }
+.news .capo .rare { color: #3FE0FF; }
+.news .capo .epic { color: #B79CFF; }
+.news .capo .leg { color: #FFC23D; }
+.news .capo p { margin: 0.4rem 0 0; }
 .news .get { clear: both; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.25rem; margin: 3rem 0 0; padding: 1.4rem 1.5rem; background: var(--raised); border: 1px solid var(--line); border-radius: 20px; }
 .news .get img { width: 64px; height: 64px; border-radius: 15px; flex: none; }
 .news .get > div:not(.g-stores) { flex: 1 1 14rem; }
@@ -47,6 +60,12 @@
 .news .get b { display: block; font-size: 1.1rem; }
 .news .get p { margin: 0.2rem 0 0; color: var(--muted); }
 .news .more { margin-top: 1.5rem; color: var(--muted); }
+.news .rel { margin: 2.5rem 0 0; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.news .rel h2 { margin: 0 0 0.9rem; font-size: 1.2rem; }
+.news .rel ul { display: grid; gap: 0.6rem; margin: 0; padding: 0; list-style: none; }
+.news .rel a { text-decoration: none; }
+.news .rel a:hover { text-decoration: underline; }
+.news .rel small { display: block; color: var(--cyan, #3FE0FF); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
 .news .list { display: grid; gap: 1.25rem; margin: 2rem 0 0; padding: 0; list-style: none; max-width: 60rem; }
 .news .post { display: grid; grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: 1.25rem 1.5rem; align-items: center; padding: 1rem; background: var(--raised); border: 1px solid var(--line); border-radius: 20px; }
 .news .post img { display: block; width: 100%; height: auto; border-radius: 14px; }
@@ -58,6 +77,9 @@
 @media (max-width: 720px) {
   .news figure.shot { float: none; width: min(15rem, 70%); margin: 1.25rem auto; }
   .news .post { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  .news .capo { grid-template-columns: 5.5rem minmax(0, 1fr); gap: 0 0.9rem; padding: 0.9rem; }
 }
 </style>
 </head>
@@ -113,17 +135,23 @@
     <h2 id="raid" class="cl"><span class="n">8.</span>Raid other estates from mission 3</h2>
     <figure class="shot"><img src="/assets/news/guide-raid.webp" width="600" height="1233" loading="lazy" alt="A city raid: pick a lane and send your men to the gate."><figcaption>A city raid: pick a lane and send your men to the gate.</figcaption></figure>
     <p>After mission 3, Attack takes you to the city raid: pick your squad and break into the estate of a rival with about the same estate rank. One star when the gate is under 50%, two when it breaks, three when the gate and both towers are down. Outposts guard what is behind them, the middle one the gate and a side one its tower, so wreck them first. Your raids refill by themselves: one every two hours, up to six.</p>
-    <p>Your own estate can be raided from mission 10, or 48 hours after you made your account once you have reached mission 3. Defenders never lose coins, and after a raid with two or more stars you get an 8‑hour shield.</p>
+    <p>Your own estate can be raided from mission 10, or 48 hours after you made your account once you have reached mission 3. Defenders never lose coins, and after a raid with two or more stars you get an 8‑hour shield. Everything about raids: <a href="/news/city-raids-explained/">City raids explained</a>.</p>
     <h2 id="daily" class="cl"><span class="n">9.</span>Come back every day</h2>
     <figure class="shot"><img src="/assets/news/guide-daily.webp" width="600" height="1233" loading="lazy" alt="The daily challenge: no waves, one attempt a day."><figcaption>The daily challenge: no waves, one attempt a day.</figcaption></figure>
     <p>While you are away, your night watch keeps the street clean and earns coins for up to 8 hours (12 with Family VIP). Open the game to collect it, and pick up your daily bonus on the way.</p>
-    <p>The daily challenge is one attempt a day: no waves, one endless stream of enemies, and the same enemies for everyone. Shop upgrades don’t count there, so everyone starts equal, and a run usually takes about four minutes. From mission 10 your score goes on the daily leaderboard.</p>
+    <p>The daily challenge is one attempt a day: no waves, one endless stream of enemies, and the same enemies for everyone. Shop upgrades don’t count there, so everyone starts equal, and a run usually takes about four minutes. From mission 10 your score goes on the daily leaderboard. More in <a href="/news/daily-challenge-update/">The daily challenge now takes about four minutes</a>.</p>
     <h2 id="capos" class="cl"><span class="n">10.</span>Collect Capos and join a family</h2>
     <figure class="shot"><img src="/assets/news/guide-capos.webp" width="600" height="1233" loading="lazy" alt="Your Capos. Shards unlock more of them."><figcaption>Your Capos. Shards unlock more of them.</figcaption></figure>
-    <p>Capos are your lieutenants. One fights at your side and has a super attack; collect shards to unlock more Capos and give them stars. Shards are rare: a few come from boss missions (every 10th and 50th), the daily family letter, contracts and the wheel.</p>
+    <p>Capos are your lieutenants. One fights at your side and has a super attack; collect shards to unlock more Capos and give them stars. Shards are rare: a few come from boss missions (every 10th and 50th), the daily family letter, contracts and the wheel. Meet all eight in <a href="/news/meet-the-capos/">Meet the Capos</a>.</p>
     <p>From mission 5 you can join a family. Donate coins to research that helps every member, open the gifts your family earns, take on the Family boss with three attacks a day and work through the weekly family quests together.</p>
     <div class="get"><img src="/assets/mh/icon.webp" width="256" height="256" alt=""><div><b>Mob Holdout: Mafia Defense</b><p>Free to play on iPhone and Android.</p></div><div class="g-stores"><a class="g-store live" href="https://apps.apple.com/app/id6835410212" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><small>Free on the</small><b>App Store</b></span></a><a class="g-store live" href="https://play.google.com/store/apps/details?id=com.astosstudio.mobholdout" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><small>Free on</small><b>Google Play</b></span></a></div></div>
     <p class="more">More about the game on the <a href="/mob-holdout/">Mob Holdout page</a>, and every update in the <a href="/patch-notes/mob-holdout/">patch notes</a>.</p>
+    <aside class="rel"><h2>More from AstosStudio</h2><ul>
+      <li><a href="/news/daily-challenge-update/"><small>Update</small>The daily challenge now takes about four minutes</a></li>
+      <li><a href="/news/city-raids-explained/"><small>Guide</small>City raids explained: outposts, stars and shields</a></li>
+      <li><a href="/news/meet-the-capos/"><small>Guide</small>Meet the Capos: eight lieutenants and their super attacks</a></li>
+      <li><a href="/news/behind-the-scenes-mob-holdout/"><small>Studio</small>Behind the scenes: making Mob Holdout</a></li>
+    </ul></aside>
   </article>
 </main>
 <footer>

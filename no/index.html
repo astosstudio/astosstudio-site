@@ -319,9 +319,12 @@ footer .mark { color: var(--ink); }
   .foot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 }
-/* Narrow phones: the header keeps the logo, Support and the language button; Games and Patch notes are in the footer. */
+/* Narrow phones: the header keeps the logo, News, Support and the language button; Games and Patch notes are in the footer.
+   Below 380px only the pixel logo stays, without the word mark. */
 @media (max-width: 560px) { .top nav a.opt2 { display: none; } }
-@media (max-width: 480px) { .top nav a:first-child { display: none; } .top { gap: 0.75rem; } .top-end { gap: 0.75rem; } }
+@media (max-width: 480px) { .top nav a:first-child { display: none; } .top { gap: 0.75rem; } .top-end { gap: 0.75rem; } .top nav { gap: 1rem; } }
+@media (max-width: 420px) { .top, .top-end { gap: 0.55rem; } .top nav { gap: 0.8rem; } .top .mark { gap: 0.5rem; } .top .mark b { font-size: 1rem; } }
+@media (max-width: 380px) { .top .mark b { display: none; } }
 @media (max-width: 400px) { .duo .card { grid-template-columns: 1fr; } .duo .phone { width: min(220px, 100%); } }
 @media (prefers-reduced-motion: reduce) { .bcell, .btn { transition: none; } .btn:hover { transform: none; } }
 </style>
@@ -338,6 +341,7 @@ footer .mark { color: var(--ink); }
   <nav aria-label="Main">
     <a href="#mob-holdout">Spill</a>
     <a class="opt" href="#studio">Studio</a>
+    <a href="/news/">Nyheter</a>
     <a class="opt2" href="/patch-notes/">Nyheter</a>
     <a href="/no/support/">Hjelp</a>
   </nav>

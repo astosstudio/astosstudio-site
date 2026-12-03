@@ -62,6 +62,9 @@ footer p { margin: 0; }
 @media (max-width: 760px) { .top nav a.opt { display: none; } .top nav { gap: 1.1rem; } }
 @media (max-width: 620px) { .foot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 400px) { .top nav a.opt2 { display: none; } }
+/* Narrow phones: Games moves to the footer (the logo goes home too); below 380px only the pixel logo stays, without the word mark. */
+@media (max-width: 480px) { .top nav a:first-child { display: none; } .top nav { gap: 1rem; } }
+@media (max-width: 380px) { .top .mark b { display: none; } }
 
 /* ---------- Text pages ---------- */
 .doc { padding-block: clamp(2rem, 5vw, 4rem) clamp(4rem, 8vw, 6rem); }

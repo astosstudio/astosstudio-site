@@ -133,6 +133,8 @@ p { margin: 0; }
 .sec-head p { color: var(--muted); font-size: 1.12rem; max-width: 40rem; }
 .status { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; font-weight: 700; padding: 0.3rem 0.75rem; border-radius: 999px; background: rgba(255, 194, 61, 0.1); color: var(--gold); border: 1px solid rgba(255, 194, 61, 0.28); }
 .status::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--gold); }
+.status.hold { background: rgba(255, 255, 255, 0.05); color: var(--muted); border-color: rgba(255, 255, 255, 0.16); }
+.status.hold::before { width: 0.45rem; height: 0.55rem; border-radius: 1px; background: linear-gradient(90deg, currentColor 0 35%, transparent 35% 65%, currentColor 65%); }
 .pn-link { font-weight: 600; text-underline-offset: 0.2em; color: var(--muted); }
 .pn-link:hover { color: var(--ink); }
 .game-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
@@ -457,8 +459,8 @@ footer .mark { color: var(--ink); }
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">W warsztacie</p>
-        <h2 id="more-title">Również w produkcji</h2>
-        <p>Trzy mniejsze gry, nad którymi pracujemy. Wypróbuj jedną tutaj.</p>
+        <h2 id="more-title">Więcej gier</h2>
+        <p>Trzy mniejsze gry z naszego warsztatu. Wypróbuj tutaj łamigłówkę z Morning Grid.</p>
       </div>
 
       <article class="card dpc" id="daily-puzzle-club" aria-labelledby="dpc-title">
@@ -509,7 +511,7 @@ footer .mark { color: var(--ink); }
           <div>
             <h3 id="rr-title">Rocket Rain</h3>
             <p class="text">Wystrzel jedną rakietę przez właściwą bramę i patrz, jak zamienia się w burzę. Przekop się przez piasek, zburz wrogi zamek i ulepszaj swój między bitwami.</p>
-            <p class="game-foot"><span class="status">W produkcji</span><a class="pn-link" href="/patch-notes/rocket-rain/">Lista zmian</a></p>
+            <p class="game-foot"><span class="status hold">Prace wstrzymane</span><a class="pn-link" href="/patch-notes/rocket-rain/">Lista zmian</a></p>
           </div>
         </article>
         <article class="card" id="kermis-jackpot" aria-labelledby="cp-title">
@@ -517,7 +519,7 @@ footer .mark { color: var(--ink); }
           <div>
             <h3 id="cp-title">Kermis Jackpot</h3>
             <p class="text">Jarmarczny automat do przepychania monet w twojej kieszeni. Wrzucaj monety przez bramkę bonusową, zakręć automatem i zdobądź Koronę Jarmarku.</p>
-            <p class="game-foot"><span class="status">W produkcji</span><a class="pn-link" href="/patch-notes/kermis-jackpot/">Lista zmian</a></p>
+            <p class="game-foot"><span class="status hold">Prace wstrzymane</span><a class="pn-link" href="/patch-notes/kermis-jackpot/">Lista zmian</a></p>
           </div>
         </article>
       </div>

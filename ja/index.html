@@ -133,6 +133,8 @@ p { margin: 0; }
 .sec-head p { color: var(--muted); font-size: 1.12rem; max-width: 40rem; }
 .status { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; font-weight: 700; padding: 0.3rem 0.75rem; border-radius: 999px; background: rgba(255, 194, 61, 0.1); color: var(--gold); border: 1px solid rgba(255, 194, 61, 0.28); }
 .status::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--gold); }
+.status.hold { background: rgba(255, 255, 255, 0.05); color: var(--muted); border-color: rgba(255, 255, 255, 0.16); }
+.status.hold::before { width: 0.45rem; height: 0.55rem; border-radius: 1px; background: linear-gradient(90deg, currentColor 0 35%, transparent 35% 65%, currentColor 65%); }
 .pn-link { font-weight: 600; text-underline-offset: 0.2em; color: var(--muted); }
 .pn-link:hover { color: var(--ink); }
 .game-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
@@ -456,9 +458,9 @@ footer .mark { color: var(--ink); }
   <section class="games" id="more-games" aria-labelledby="more-title">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">制作中</p>
-        <h2 id="more-title">こちらも開発中</h2>
-        <p>開発中の小さなゲームが3本あります。ここで1本、試してみてください。</p>
+        <p class="eyebrow">工房</p>
+        <h2 id="more-title">ほかのゲーム</h2>
+        <p>私たちの工房から生まれた小さなゲームが3本あります。ここで Morning Grid のパズルを試してみてください。</p>
       </div>
 
       <article class="card dpc" id="daily-puzzle-club" aria-labelledby="dpc-title">
@@ -509,7 +511,7 @@ footer .mark { color: var(--ink); }
           <div>
             <h3 id="rr-title">Rocket Rain</h3>
             <p class="text">正しいゲートにロケットを撃ち込み、嵐のように増える様子を楽しもう。砂を掘り進み、敵の城を崩し、戦いの合間に自分の城を強化しよう。</p>
-            <p class="game-foot"><span class="status">開発中</span><a class="pn-link" href="/patch-notes/rocket-rain/">パッチノート</a></p>
+            <p class="game-foot"><span class="status hold">開発休止中</span><a class="pn-link" href="/patch-notes/rocket-rain/">パッチノート</a></p>
           </div>
         </article>
         <article class="card" id="kermis-jackpot" aria-labelledby="cp-title">
@@ -517,7 +519,7 @@ footer .mark { color: var(--ink); }
           <div>
             <h3 id="cp-title">Kermis Jackpot</h3>
             <p class="text">お祭りのコインプッシャーをポケットに。ボーナスゲートにコインを落とし、スロットを回して、ケルミス・クラウンを狙いましょう。</p>
-            <p class="game-foot"><span class="status">開発中</span><a class="pn-link" href="/patch-notes/kermis-jackpot/">パッチノート</a></p>
+            <p class="game-foot"><span class="status hold">開発休止中</span><a class="pn-link" href="/patch-notes/kermis-jackpot/">パッチノート</a></p>
           </div>
         </article>
       </div>

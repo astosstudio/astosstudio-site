@@ -133,6 +133,8 @@ p { margin: 0; }
 .sec-head p { color: var(--muted); font-size: 1.12rem; max-width: 40rem; }
 .status { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; font-weight: 700; padding: 0.3rem 0.75rem; border-radius: 999px; background: rgba(255, 194, 61, 0.1); color: var(--gold); border: 1px solid rgba(255, 194, 61, 0.28); }
 .status::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--gold); }
+.status.hold { background: rgba(255, 255, 255, 0.05); color: var(--muted); border-color: rgba(255, 255, 255, 0.16); }
+.status.hold::before { width: 0.45rem; height: 0.55rem; border-radius: 1px; background: linear-gradient(90deg, currentColor 0 35%, transparent 35% 65%, currentColor 65%); }
 .pn-link { font-weight: 600; text-underline-offset: 0.2em; color: var(--muted); }
 .pn-link:hover { color: var(--ink); }
 .game-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
@@ -456,9 +458,9 @@ footer .mark { color: var(--ink); }
   <section class="games" id="more-games" aria-labelledby="more-title">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">작업 중</p>
-        <h2 id="more-title">함께 개발 중인 게임</h2>
-        <p>지금 만들고 있는 작은 게임 세 가지입니다. 여기서 하나를 직접 해 보세요.</p>
+        <p class="eyebrow">작업실</p>
+        <h2 id="more-title">다른 게임</h2>
+        <p>저희 작업실에서 나온 작은 게임 세 가지입니다. 여기서 Morning Grid 퍼즐을 직접 풀어 보세요.</p>
       </div>
 
       <article class="card dpc" id="daily-puzzle-club" aria-labelledby="dpc-title">
@@ -509,7 +511,7 @@ footer .mark { color: var(--ink); }
           <div>
             <h3 id="rr-title">Rocket Rain</h3>
             <p class="text">올바른 게이트로 로켓을 쏘고 폭풍으로 변하는 모습을 지켜보세요. 모래를 파고들어 적의 성을 무너뜨리고, 전투 사이에 내 성을 강화하세요.</p>
-            <p class="game-foot"><span class="status">개발 중</span><a class="pn-link" href="/patch-notes/rocket-rain/">패치 노트</a></p>
+            <p class="game-foot"><span class="status hold">개발 보류</span><a class="pn-link" href="/patch-notes/rocket-rain/">패치 노트</a></p>
           </div>
         </article>
         <article class="card" id="kermis-jackpot" aria-labelledby="cp-title">
@@ -517,7 +519,7 @@ footer .mark { color: var(--ink); }
           <div>
             <h3 id="cp-title">Kermis Jackpot</h3>
             <p class="text">축제의 코인 푸셔를 주머니 속에. 보너스 게이트로 코인을 떨어뜨리고, 슬롯을 돌리고, 케르미스 왕관을 노리세요.</p>
-            <p class="game-foot"><span class="status">개발 중</span><a class="pn-link" href="/patch-notes/kermis-jackpot/">패치 노트</a></p>
+            <p class="game-foot"><span class="status hold">개발 보류</span><a class="pn-link" href="/patch-notes/kermis-jackpot/">패치 노트</a></p>
           </div>
         </article>
       </div>

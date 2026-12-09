@@ -38,7 +38,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.astosstudio.com/#org","name":"AstosStudio","alternateName":["Astos Studio","astos studio"],"url":"https://www.astosstudio.com/","logo":"https://www.astosstudio.com/apple-touch-icon.png","email":"support@astosstudio.com","sameAs":["https://www.instagram.com/astosstudio/", "https://www.facebook.com/profile.php?id=61595903116816", "https://www.youtube.com/@astosstudio", "https://www.tiktok.com/@astosstudio"]},{"@type":"WebSite","@id":"https://www.astosstudio.com/#site","url":"https://www.astosstudio.com/","name":"AstosStudio","alternateName":"Astos Studio","publisher":{"@id":"https://www.astosstudio.com/#org"},"inLanguage":"uk"},{"@type":"VideoGame","name":"Mob Holdout: Mafia Defense","alternateName":"Mob Holdout","url":"https://www.astosstudio.com/uk/mob-holdout/","description":"Захищай свою вулицю, будуй місто й здійснюй набіги на маєтки суперників. Наймай легендарних капо та веди сім’ю в неоновому світі мафії.","genre":["Strategy","Tower defense"],"gamePlatform":["iOS","Android"],"applicationCategory":"Game","operatingSystem":"iOS, Android","installUrl":"https://apps.apple.com/app/id6835410212","image":"https://www.astosstudio.com/assets/mh/icon.png","author":{"@id":"https://www.astosstudio.com/#org"},"publisher":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Daily Puzzle Club","description":"Три логічні головоломки щодня: Binairo, Queens і Nonogram. Однаковий набір для всіх і жодної реклами.","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Rocket Rain","description":"Фортеця проти фортеці. Запустіть ракету крізь правильну браму, подивіться, як вона перетворюється на бурю, і зруйнуйте ворожий замок.","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Kermis Jackpot","description":"Ярмарковий автомат із монетами у вашій кишені. Кидайте монети крізь бонусну браму, крутіть слот і полюйте на Корону ярмарку.","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.astosstudio.com/#org","name":"AstosStudio","alternateName":["Astos Studio","astos studio"],"url":"https://www.astosstudio.com/","logo":"https://www.astosstudio.com/apple-touch-icon.png","email":"support@astosstudio.com","sameAs":["https://www.instagram.com/astosstudio/", "https://www.facebook.com/profile.php?id=61595903116816", "https://www.youtube.com/@astosstudio", "https://www.tiktok.com/@astosstudio"]},{"@type":"WebSite","@id":"https://www.astosstudio.com/#site","url":"https://www.astosstudio.com/","name":"AstosStudio","alternateName":"Astos Studio","publisher":{"@id":"https://www.astosstudio.com/#org"},"inLanguage":"uk"},{"@type":"VideoGame","name":"Mob Holdout: Mafia Defense","alternateName":"Mob Holdout","url":"https://www.astosstudio.com/uk/mob-holdout/","description":"Захищай свою вулицю, будуй місто й здійснюй набіги на маєтки суперників. Наймай легендарних капо та веди сім’ю в неоновому світі мафії.","genre":["Strategy","Tower defense"],"gamePlatform":["iOS","Android"],"applicationCategory":"Game","operatingSystem":"iOS, Android","installUrl":"https://apps.apple.com/app/id6835410212","image":"https://www.astosstudio.com/assets/mh/icon.png","author":{"@id":"https://www.astosstudio.com/#org"},"publisher":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Morning Grid","alternateName":"Daily Puzzle Club","description":"Три логічні головоломки щоранку, однакові для всіх: Bulbs, Lanterns, нонограми з картинками, Heads & Tails і числові сітки. Без спливної реклами.","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Rocket Rain","description":"Фортеця проти фортеці. Запустіть ракету крізь правильну браму, подивіться, як вона перетворюється на бурю, і зруйнуйте ворожий замок.","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}},{"@type":"VideoGame","name":"Kermis Jackpot","description":"Ярмарковий автомат із монетами у вашій кишені. Кидайте монети крізь бонусну браму, крутіть слот і полюйте на Корону ярмарку.","gamePlatform":["iOS","Android"],"author":{"@id":"https://www.astosstudio.com/#org"}}]}</script>
 <style>
 /* Archivo (SIL Open Font License), self-hosted: no requests to Google, so no visitor data leaves this site */
 @font-face {
@@ -218,6 +218,7 @@ a.store:hover, a.store:focus-visible { border-color: var(--cyan); background: rg
 .games { padding-block: clamp(4rem, 9vw, 7rem); border-bottom: 1px solid var(--line); }
 .card { border: 1px solid var(--line); border-radius: 24px; background: var(--raised); }
 .card h3 { font-size: clamp(1.7rem, 3vw, 2.3rem); font-stretch: 122%; margin-bottom: 0.8rem; }
+.card .alias { margin: -0.55rem 0 0.9rem; color: var(--muted); font-weight: 600; font-size: 0.95rem; letter-spacing: 0.02em; }
 .card p.text { color: var(--muted); margin-bottom: 1.4rem; max-width: 36rem; }
 .dpc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; padding: clamp(1.5rem, 4vw, 3rem); }
 .puzzle-side { display: grid; justify-items: center; gap: 1rem; }
@@ -229,9 +230,10 @@ a.store:hover, a.store:focus-visible { border-color: var(--cyan); background: rg
 .bcell { aspect-ratio: 1; border: 0; padding: 0; border-radius: 8px; background: var(--cell); cursor: pointer; display: grid; place-items: center; font: inherit; color: inherit; transition: background-color 120ms ease, box-shadow 120ms ease; }
 .bcell:hover { box-shadow: inset 0 0 0 2px var(--line-2); }
 .bcell.fixed { cursor: default; background: transparent; box-shadow: inset 0 0 0 2px var(--cell); }
-.bcell::after { content: ""; width: 56%; height: 56%; border-radius: 50%; }
-.bcell[data-v="1"]::after { background: var(--tile); }
-.bcell[data-v="0"]::after { box-shadow: inset 0 0 0 0.32rem var(--ring); }
+.bcell::after { content: ""; width: 64%; height: 64%; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: clamp(0.8rem, 3.4vw, 1.1rem); line-height: 1; font-variant-numeric: tabular-nums; }
+.bcell[data-v="1"]::after { content: "1"; color: var(--ring); box-shadow: inset 0 0 0 0.16rem var(--ring); }
+.bcell[data-v="0"]::after { content: "0"; color: #C9CEDD; box-shadow: inset 0 0 0 0.16rem #8C93A8; }
+.bcell.fixed[data-v]::after { box-shadow: inset 0 0 0 0.22rem currentColor; }
 .bcell.bad { background: color-mix(in srgb, var(--bad) 18%, var(--cell)); box-shadow: inset 0 0 0 2px var(--bad); }
 .board.solved .bcell { background: color-mix(in srgb, var(--tile) 12%, var(--cell)); }
 .board-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1rem; min-height: 2.5rem; }
@@ -461,34 +463,43 @@ footer .mark { color: var(--ink); }
 
       <article class="card dpc" id="daily-puzzle-club" aria-labelledby="dpc-title">
         <div>
-          <h3 id="dpc-title">Daily Puzzle Club</h3>
-          <p class="text">Три нові логічні головоломки щодня. Усі отримують однаковий набір, і реклами немає.</p>
+          <h3 id="dpc-title">Morning Grid</h3>
+          <p class="alias">Daily Puzzle Club</p>
+          <p class="text">Три нові логічні головоломки щоранку, однакові для всіх, і кожну можна розв’язати самою логікою. Без спливної реклами: відео вмикається, лише коли ви самі просите нагороду.</p>
           <ul class="types" aria-label="Види головоломок">
             <li>
-              <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="8" fill="var(--cell)"/><circle cx="12" cy="12" r="5" fill="var(--tile)"/><circle cx="24" cy="12" r="4" fill="none" stroke="var(--ring)" stroke-width="2.5"/><circle cx="12" cy="24" r="4" fill="none" stroke="var(--ring)" stroke-width="2.5"/><circle cx="24" cy="24" r="5" fill="var(--tile)"/></svg>
-              Binairo
+              <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="8" fill="var(--cell)"/><g fill="none" stroke-width="2.4"><circle cx="12" cy="12" r="4.6" stroke="var(--ring)"/><circle cx="24" cy="24" r="4.6" stroke="var(--ring)"/><circle cx="24" cy="12" r="4.6" stroke="#8C93A8"/><circle cx="12" cy="24" r="4.6" stroke="#8C93A8"/></g><path d="M12 10v4M24 22v4" stroke="var(--ring)" stroke-width="1.8" stroke-linecap="round"/></svg>
+              Bulbs
             </li>
             <li>
-              <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="8" fill="var(--cell)"/><rect x="5" y="5" width="13" height="26" rx="3" fill="var(--tile)" opacity=".25"/><rect x="18" y="5" width="13" height="13" rx="3" fill="var(--coin)" opacity=".45"/><path d="M19.5 26.5h9l1-7-3.2 2.6L24 17.5l-2.3 4.6-3.2-2.6z" fill="var(--ink)"/></svg>
-              Queens
+              <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="8" fill="var(--cell)"/><g transform="translate(6 6)" fill="#A99CF0"><path d="M11.2 1.2h1.6v2.3h-1.6zM8.3 3.4h7.4a1 1 0 0 1 1 1v1.3H7.3V4.4a1 1 0 0 1 1-1zM7.6 18.3h8.8v1.4a1 1 0 0 1-1 1H8.6a1 1 0 0 1-1-1zM11.3 20.6h1.4v2.6h-1.4z"/><ellipse cx="12" cy="12" rx="8.4" ry="6.7" fill-opacity=".5"/><ellipse cx="12" cy="12" rx="5.3" ry="6.7" fill-opacity=".45"/><ellipse cx="12" cy="12" rx="2.1" ry="6.7" fill-opacity=".8"/></g></svg>
+              Lanterns
             </li>
             <li>
               <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="8" fill="var(--cell)"/><rect x="7" y="7" width="6" height="6" rx="1.5" fill="var(--tile)"/><rect x="15" y="7" width="6" height="6" rx="1.5" fill="var(--tile)"/><rect x="23" y="15" width="6" height="6" rx="1.5" fill="var(--tile)"/><rect x="7" y="15" width="6" height="6" rx="1.5" fill="var(--tile)"/><rect x="15" y="23" width="6" height="6" rx="1.5" fill="var(--tile)"/><rect x="23" y="23" width="6" height="6" rx="1.5" fill="var(--tile)"/></svg>
               Nonogram
+            </li>
+            <li>
+              <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="8" fill="var(--cell)"/><circle cx="22.5" cy="20" r="7.5" fill="#B9C0D4"/><circle cx="22.5" cy="20" r="5" fill="none" stroke="#8C93A8" stroke-width="1.4"/><circle cx="13.5" cy="15" r="7.5" fill="var(--coin)"/><circle cx="13.5" cy="15" r="5" fill="none" stroke="#B8862E" stroke-width="1.4"/></svg>
+              Heads &amp; Tails
+            </li>
+            <li>
+              <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="8" fill="var(--cell)"/><g fill="none" stroke="#5CC6B6" stroke-width="1.4" opacity=".7"><rect x="6.5" y="6.5" width="23" height="23" rx="2"/><path d="M18 6.5v23M6.5 18h23"/></g><g fill="var(--ink)" font-size="9" font-weight="800" text-anchor="middle" font-family="system-ui, sans-serif"><text x="12.25" y="15.5">3</text><text x="23.75" y="27">1</text><text x="23.75" y="15.5" fill="#5CC6B6">2</text></g></svg>
+              Числові сітки
             </li>
           </ul>
           <p class="game-foot"><span class="status">У розробці</span><a class="pn-link" href="/patch-notes/daily-puzzle-club/">Список змін</a></p>
         </div>
         <div class="puzzle-side">
           <div class="board-wrap">
-            <div class="board-head"><b>Спробуйте Binairo</b><span id="timer">0:00</span></div>
-            <div class="board" id="board" role="grid" aria-label="Головоломка Binairo, 6 на 6"></div>
+            <div class="board-head"><b>Спробуйте Bulbs</b><span id="timer">0:00</span></div>
+            <div class="board" id="board" role="grid" aria-label="Головоломка Bulbs, 6 на 6"></div>
             <div class="board-foot">
               <p class="board-msg" id="board-msg" aria-live="polite">Торкніться клітинки, щоб почати.</p>
               <button class="reset" id="reset" type="button">Почати знову</button>
             </div>
           </div>
-          <p class="how">Торкніться один раз, щоб поставити крапку, двічі – кільце. У кожному рядку й стовпці по три кожного знака і ніколи не буває трьох однакових поспіль.</p>
+          <p class="how">Торкніться один раз, щоб поставити 0, двічі – 1. У кожному рядку й стовпці по три кожної цифри і ніколи не буває трьох однакових поспіль.</p>
         </div>
       </article>
 
@@ -575,7 +586,7 @@ footer .mark { color: var(--ink); }
         <h2>Ігри</h2>
         <nav aria-label="Ігри">
           <a href="/uk/mob-holdout/">Mob Holdout</a>
-          <a href="#daily-puzzle-club">Daily Puzzle Club</a>
+          <a href="#daily-puzzle-club">Morning Grid</a>
           <a href="#rocket-rain">Rocket Rain</a>
           <a href="#kermis-jackpot">Kermis Jackpot</a>
         </nav>
@@ -904,7 +915,7 @@ function hudPill(ctx, x, y, w, txt, dot, align) {
   runScene(canvas, step, draw);
 })();
 
-/* ---------- Playable Binairo ---------- */
+/* ---------- Playable Bulbs (Binairo) ---------- */
 (function () {
   var PUZZLE = [".0.011", ".1.0.0", "..1..1", "...01.", "1.0..1", "1..1.."];
   var N = 6, board = document.getElementById("board"), msg = document.getElementById("board-msg");
@@ -913,7 +924,7 @@ function hudPill(ctx, x, y, w, txt, dot, align) {
 
   function label(r, c) {
     var v = state[r][c];
-    return "Рядок " + (r + 1) + ", стовпець " + (c + 1) + ": " + (v === 1 ? "крапка" : v === 0 ? "кільце" : "порожньо") + (fixed[r][c] ? ", дано" : "");
+    return "Рядок " + (r + 1) + ", стовпець " + (c + 1) + ": " + (v === 1 ? "1, увімкнена" : v === 0 ? "0, вимкнена" : "порожньо") + (fixed[r][c] ? ", дано" : "");
   }
   function fmt(s) { return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
 
@@ -945,7 +956,7 @@ function hudPill(ctx, x, y, w, txt, dot, align) {
     if (fixed[r][c] || done) return;
     if (!t0) { t0 = Date.now(); tick = setInterval(function () { timerEl.textContent = fmt(Math.floor((Date.now() - t0) / 1000)); }, 250); msg.textContent = "По три кожного в рядку й стовпці."; }
     var v = state[r][c];
-    state[r][c] = v === null ? 1 : v === 1 ? 0 : null;
+    state[r][c] = v === null ? 0 : v === 0 ? 1 : null;
     refresh();
   }
 

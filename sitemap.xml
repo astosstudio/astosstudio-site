@@ -349,6 +349,10 @@
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
+    <loc>https://www.astosstudio.com/news/winter-festival/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://www.astosstudio.com/privacy/</loc>
     <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.astosstudio.com/privacy/"/>
@@ -1847,9 +1851,5 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.astosstudio.com/ja/mob-holdout/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.astosstudio.com/ko/mob-holdout/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astosstudio.com/mob-holdout/"/>
-  </url>
-  <url>
-    <loc>https://www.astosstudio.com/news/winter-festival/</loc>
-    <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>

@@ -234,6 +234,30 @@ a.g-store:hover, a.g-store:focus-visible { border-color: var(--cyan, #3FE0FF); b
 .g-trailer h2::before { content: ""; display: block; width: 2.6rem; height: 4px; border-radius: 2px; background: var(--c); margin-bottom: 1.1rem; }
 .g-trailer p { margin: 0.8rem 0 0; color: var(--muted); font-size: 1.05rem; }
 .g-trailer video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin-top: 1.5rem; border-radius: 20px; border: 1px solid var(--line); background: #0B1024; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5), 0 0 70px -20px var(--c); }
+/* Short clips on the game page (12 Dec 2026): 4 columns, a swipeable row on phones */
+.g-clips { max-width: 56rem; margin: clamp(3rem, 7vw, 6rem) auto 0; }
+.game article .g-clips h2 { margin: 0; font-size: clamp(1.5rem, 3.4vw, 2.3rem); line-height: 1.1; text-transform: uppercase; overflow-wrap: anywhere; }
+.g-clips h2::before { content: ""; display: block; width: 2.6rem; height: 4px; border-radius: 2px; background: var(--c); margin-bottom: 1.1rem; }
+.g-clips > p { margin: 0.8rem 0 0; color: var(--muted); font-size: 1.05rem; }
+.g-clip-list { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.g-clip { position: relative; display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: #0B1024; color: var(--ink); text-decoration: none; }
+.g-clip img, .g-clip-list video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; }
+.g-clip-list video { border: 1px solid var(--line); border-radius: 16px; background: #0B1024; }
+.g-clip .play { position: absolute; left: 50%; top: 44%; width: 3.2rem; height: 3.2rem; transform: translate(-50%, -50%); transition: transform 0.15s; }
+.g-clip .play circle { fill: rgba(7, 10, 22, 0.62); stroke: rgba(255, 255, 255, 0.85); stroke-width: 2; }
+.g-clip .play path { fill: #fff; }
+.g-clip:hover .play, .g-clip:focus-visible .play { transform: translate(-50%, -50%) scale(1.12); }
+.g-clip span { position: absolute; left: 0; right: 0; bottom: 0; padding: 2.4rem 0.8rem 0.75rem; background: linear-gradient(rgba(7, 10, 22, 0), rgba(7, 10, 22, 0.92) 55%); font-weight: 700; font-size: 0.92rem; line-height: 1.25; }
+.g-clips-more { margin: 1rem 0 0; font-size: 0.98rem; }
+.g-clips-more a { color: var(--muted); }
+.g-clips-more a:hover { color: var(--ink); }
+@media (max-width: 560px) {
+  /* edge to edge: .wrap has 1.25rem side margins below 640px */
+  .g-clip-list { display: flex; gap: 0.75rem; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -1.25rem; padding: 0 1.25rem 0.5rem; scroll-padding-inline: 1.25rem; scrollbar-width: none; }
+  .g-clip-list::-webkit-scrollbar { display: none; }
+  .g-clip-list li { flex: 0 0 44%; scroll-snap-align: start; }
+  .g-clip .play { width: 2.6rem; height: 2.6rem; }
+}
 .g-rows { display: grid; gap: clamp(2.5rem, 6vw, 5rem); margin-top: clamp(3rem, 7vw, 6rem); }
 .g-row { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 34rem); gap: clamp(1.5rem, 5vw, 4.5rem); align-items: center; justify-content: center; }
 .g-row:nth-child(even) { grid-template-columns: minmax(0, 34rem) minmax(0, 17rem); }

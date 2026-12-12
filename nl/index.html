@@ -115,6 +115,16 @@ p { margin: 0; }
 .langs-menu li a { display: block; padding: 0.5rem 0.8rem; border-radius: 10px; text-decoration: none; color: var(--muted); }
 .langs-menu li a:hover { color: var(--ink); background: var(--cell); }
 .langs-menu li a[aria-current="page"] { background: var(--ink); color: var(--bg); }
+/* Phones and small tablets: the links in the top bar go into a Menu button with a dropdown (12 Dec 2026) */
+.nav-menu { display: none; position: relative; }
+.nav-menu > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding: 0.45rem 0.95rem; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 0.95rem; font-weight: 600; user-select: none; }
+.nav-menu > summary::-webkit-details-marker { display: none; }
+.nav-menu > summary:hover, .nav-menu[open] > summary { color: var(--ink); border-color: var(--line-2); }
+.nav-menu > summary svg { width: 1.2em; height: 1.2em; flex: none; }
+.nav-menu ul { position: absolute; right: 0; top: calc(100% + 0.5rem); z-index: 50; margin: 0; padding: 0.4rem; list-style: none; min-width: 13rem; display: grid; gap: 2px; background: var(--raised); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5); }
+.nav-menu li a { display: block; padding: 0.75rem 0.95rem; border-radius: 10px; text-decoration: none; color: var(--muted); font-weight: 600; }
+.nav-menu li a:hover { color: var(--ink); background: var(--cell); }
+@media (max-width: 760px) { .top.has-menu nav { display: none; } .nav-menu { display: block; } .langs-menu > summary { min-height: 2.75rem; min-width: 2.75rem; justify-content: center; } }
 :lang(ko) { word-break: keep-all; }
 
 /* ---------- Buttons, labels ---------- */
@@ -357,7 +367,7 @@ footer .mark { color: var(--ink); }
 <body>
 
 <div class="site-head">
-<header class="wrap top">
+<header class="wrap top has-menu">
   <a class="mark" href="/nl/" aria-label="AstosStudio">
     <svg viewBox="0 0 7 7" aria-hidden="true"><rect width="7" height="7" rx="1.4" fill="#182033"/><g fill="#6F86FF"><rect x="2" y="1" width=".86" height=".86" rx=".14"/><rect x="3" y="1" width=".86" height=".86" rx=".14"/><rect x="4" y="1" width=".86" height=".86" rx=".14"/><rect x="1" y="2" width=".86" height=".86" rx=".14"/><rect x="5" y="2" width=".86" height=".86" rx=".14"/><rect x="1" y="3" width=".86" height=".86" rx=".14"/><rect x="2" y="3" width=".86" height=".86" rx=".14"/><rect x="3" y="3" width=".86" height=".86" rx=".14"/><rect x="4" y="3" width=".86" height=".86" rx=".14"/><rect x="5" y="3" width=".86" height=".86" rx=".14"/><rect x="1" y="4" width=".86" height=".86" rx=".14"/><rect x="5" y="4" width=".86" height=".86" rx=".14"/><rect x="1" y="5" width=".86" height=".86" rx=".14"/><rect x="5" y="5" width=".86" height=".86" rx=".14"/></g></svg>
     <b>astos studio</b>
@@ -388,6 +398,16 @@ footer .mark { color: var(--ink); }
     <li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
     <li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li>
     <li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li>
+    </ul>
+  </details>
+  <details class="nav-menu">
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>Menu</span></summary>
+    <ul role="list">
+      <li><a href="#mob-holdout">Games</a></li>
+      <li><a href="#studio">Studio</a></li>
+      <li><a href="/news/">Nieuws</a></li>
+      <li><a href="/patch-notes/">Patch notes</a></li>
+      <li><a href="/nl/support/">Hulp</a></li>
     </ul>
   </details>
   </div>
@@ -1212,6 +1232,23 @@ function hudPill(ctx, x, y, w, txt, dot, align) {
 
   resetBtn.addEventListener("click", build);
   build();
+})();
+</script>
+<script>
+/* Top-bar menu and language menu: one open at a time; close on a tap outside, Escape or a link (12 Dec 2026) */
+(function () {
+  var ds = document.querySelectorAll("details.nav-menu, details.langs-menu");
+  function closeAll(keep) { for (var i = 0; i < ds.length; i++) if (ds[i] !== keep) ds[i].open = false; }
+  for (var i = 0; i < ds.length; i++) (function (d) {
+    d.querySelector("summary").addEventListener("click", function () { if (!d.open) closeAll(d); });
+    d.addEventListener("toggle", function () { if (d.open) closeAll(d); });
+    d.addEventListener("click", function (e) { if (e.target.closest("a")) d.open = false; });
+  })(ds[i]);
+  document.addEventListener("click", function (e) { if (!e.target.closest("details.nav-menu, details.langs-menu")) closeAll(); }, true);
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    for (var i = 0; i < ds.length; i++) if (ds[i].open) { ds[i].open = false; if (ds[i].contains(document.activeElement)) ds[i].querySelector("summary").focus(); }
+  });
 })();
 </script>
 </body>

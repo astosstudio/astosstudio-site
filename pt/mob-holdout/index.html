@@ -38,13 +38,13 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=20261212">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://www.astosstudio.com/pt/"},{"@type":"ListItem","position":2,"name":"Mob Holdout","item":"https://www.astosstudio.com/pt/mob-holdout/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Mob Holdout: Mafia Defense","alternateName":"Mob Holdout","url":"https://www.astosstudio.com/pt/mob-holdout/","description":"Defenda sua rua, construa sua cidade e ataque mansões rivais. Recrute capos lendários e lidere sua família em um mundo mafioso de neon.","image":"https://www.astosstudio.com/assets/mh/icon.png","screenshot":["https://www.astosstudio.com/assets/mh/city.jpg","https://www.astosstudio.com/assets/mh/battle.jpg","https://www.astosstudio.com/assets/mh/upgrade.jpg","https://www.astosstudio.com/assets/mh/raid.jpg","https://www.astosstudio.com/assets/mh/capos.jpg","https://www.astosstudio.com/assets/mh/missions.jpg"],"genre":["Strategy","Tower defense"],"gamePlatform":["iOS","Android"],"applicationCategory":"Game","operatingSystem":"iOS, Android","installUrl":"https://apps.apple.com/app/id6835410212","sameAs":["https://apps.apple.com/app/id6835410212","https://play.google.com/store/apps/details?id=com.astosstudio.mobholdout"],"inLanguage":["en","es","pt","fr","de","da","no","sv","pl","ru","uk","zh-Hans","ja","ko"],"trailer":{"@type":"VideoObject","name":"Mob Holdout: Mafia Defense – Trailer","description":"A 30-second trailer of Mob Holdout: Mafia Defense, captured in the game.","thumbnailUrl":"https://www.astosstudio.com/assets/press/t-trailer.webp","uploadDate":"2026-12-10T00:00:00+01:00","duration":"PT30S","contentUrl":"https://www.astosstudio.com/assets/press/mobholdout-trailer-30s-1920x1080.mp4","sameAs":"https://www.youtube.com/watch?v=QyMYvq3rFUk","width":1920,"height":1080,"inLanguage":"en"},"author":{"@type":"Organization","@id":"https://www.astosstudio.com/#org","name":"AstosStudio","alternateName":"Astos Studio","url":"https://www.astosstudio.com/","sameAs":["https://www.instagram.com/astosstudio/","https://www.facebook.com/profile.php?id=61595903116816","https://www.youtube.com/@astosstudio","https://www.tiktok.com/@astosstudio"]},"publisher":{"@type":"Organization","@id":"https://www.astosstudio.com/#org","name":"AstosStudio","alternateName":"Astos Studio","url":"https://www.astosstudio.com/","sameAs":["https://www.instagram.com/astosstudio/","https://www.facebook.com/profile.php?id=61595903116816","https://www.youtube.com/@astosstudio","https://www.tiktok.com/@astosstudio"]}}</script>
 </head>
 <body>
 <div class="site-head">
-<header class="wrap top">
+<header class="wrap top has-menu">
   <a class="mark" href="/pt/" aria-label="AstosStudio"><svg viewBox="0 0 7 7" aria-hidden="true"><rect width="7" height="7" rx="1.4" fill="#182033"/><g fill="#6F86FF"><rect x="2" y="1" width=".86" height=".86" rx=".14"/><rect x="3" y="1" width=".86" height=".86" rx=".14"/><rect x="4" y="1" width=".86" height=".86" rx=".14"/><rect x="1" y="2" width=".86" height=".86" rx=".14"/><rect x="5" y="2" width=".86" height=".86" rx=".14"/><rect x="1" y="3" width=".86" height=".86" rx=".14"/><rect x="2" y="3" width=".86" height=".86" rx=".14"/><rect x="3" y="3" width=".86" height=".86" rx=".14"/><rect x="4" y="3" width=".86" height=".86" rx=".14"/><rect x="5" y="3" width=".86" height=".86" rx=".14"/><rect x="1" y="4" width=".86" height=".86" rx=".14"/><rect x="5" y="4" width=".86" height=".86" rx=".14"/><rect x="1" y="5" width=".86" height=".86" rx=".14"/><rect x="5" y="5" width=".86" height=".86" rx=".14"/></g></svg><b>astos studio</b></a>
   <nav aria-label="Main">
     <a href="/pt/#mob-holdout">Jogos</a>
@@ -53,6 +53,16 @@
     <a class="opt2" href="/patch-notes/">Novidades</a>
     <a href="/pt/support/">Ajuda</a>
   </nav>
+  <details class="nav-menu">
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>Menu</span></summary>
+    <ul role="list">
+      <li><a href="/pt/#mob-holdout">Jogos</a></li>
+      <li><a href="/pt/#studio">Estúdio</a></li>
+      <li><a href="/news/">Notícias</a></li>
+      <li><a href="/patch-notes/">Novidades</a></li>
+      <li><a href="/pt/support/">Ajuda</a></li>
+    </ul>
+  </details>
 </header>
 </div>
 <main class="wrap doc game">
@@ -164,6 +174,23 @@
     </div>
   </div>
 </footer>
+<script>
+/* Top-bar menu and language menu: one open at a time; close on a tap outside, Escape or a link (12 Dec 2026) */
+(function () {
+  var ds = document.querySelectorAll("details.nav-menu, details.langs-menu");
+  function closeAll(keep) { for (var i = 0; i < ds.length; i++) if (ds[i] !== keep) ds[i].open = false; }
+  for (var i = 0; i < ds.length; i++) (function (d) {
+    d.querySelector("summary").addEventListener("click", function () { if (!d.open) closeAll(d); });
+    d.addEventListener("toggle", function () { if (d.open) closeAll(d); });
+    d.addEventListener("click", function (e) { if (e.target.closest("a")) d.open = false; });
+  })(ds[i]);
+  document.addEventListener("click", function (e) { if (!e.target.closest("details.nav-menu, details.langs-menu")) closeAll(); }, true);
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    for (var i = 0; i < ds.length; i++) if (ds[i].open) { ds[i].open = false; if (ds[i].contains(document.activeElement)) ds[i].querySelector("summary").focus(); }
+  });
+})();
+</script>
 <script>
 /* Page views, counted without cookies and without storing your IP address. See /privacy/. */
 (function () {

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AstosStudio: news and patch notes</title>
+    <link>https://www.astosstudio.com/news/</link>
+    <description>News, guides and patch notes from AstosStudio, the independent studio behind Mob Holdout: Mafia Defense.</description>
+    <language>en</language>
+    <atom:link href="https://www.astosstudio.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <image>
+      <url>https://www.astosstudio.com/apple-touch-icon.png</url>
+      <title>AstosStudio: news and patch notes</title>
+      <link>https://www.astosstudio.com/news/</link>
+    </image>
+    <item>
+      <title>Mob Holdout 0.29: One tap, one action</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-29</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-29</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Tapping the coins above the Districts building in your city opens the district map. On phones, that same tap could also land on the district underneath, and you got the message This district is already yours. The tap now only opens the map.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.28: Version 1.0.4</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-28</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-28</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Version 1.0.4 is out on the App Store and Google Play. New players get the shorter first battle from the very first launch.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The lessons for the grenade and your Capo only count once the grenade really flies or your Capo really attacks. With nothing to hit, a small group of enemies comes in, so one tap is always enough.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On slower phones, the text of a tip could be missing for the first second, with only the arrow showing. The text now shows straight away.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; After a fresh install, the Attack button could be missing, and the home screen said Win mission 3 · opens Heist instead of opens City raid.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; If the game closes unexpectedly in the first three minutes after starting, the next starts use lighter graphics. Until now that only counted in the first 90 seconds.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.27: A shorter first battle</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-27</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-27</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The first battle for new players is shorter: three waves at double speed instead of five, without the speed button. You still learn every step, from upgrades and the golden card to the grenade, your Capo and the boss.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On some phones, tips such as Build and Pick a lane in your first city raid stayed see-through or invisible while the game waited for you. They now always show.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; If you took longer than 90 seconds to get back to the question for your name, you got no name and no tutorial that session. The game now keeps waiting.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On a slow phone you could close the panel at the tutorial step for the gate, and skip that step.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Districts and investing are now one scrolling list, so you see far more districts at once.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; There is no Collect button until you own a district.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A question about a district now opens over the map, instead of over the street of the battle.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On Android, the back button during the story before a district battle took you to your city and marked the story as seen. It now takes you back to the map, and you can still watch the story.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.26: Version 1.0.3</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-26</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-26</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Version 1.0.3 is out on the App Store and Google Play. New players get the Winter festival and every improvement up to version 0.25 from the very first launch.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; On Android, a notification now tells you when another player has raided your city.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Settings › Help now also shows which version of the app you have.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.25: The Winter festival is coming</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-25</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-25</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; The Winter festival runs from 17 December to 6 January. Every battle and every city raid earns gifts, and the festival fight on the winter street earns the most.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Ten rewards for the gifts you collect, with the title Winter king at the top.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; A festival shop with eight items, from the winter skin and a festival crate to boosts and Capo shards.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; A calendar with twelve doors, from 20 to 31 December. Missed a door? You can still open it the next day.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Double the gifts of a battle by watching an ad on the result screen, up to ten times a day.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; The Winter pack: 200 diamonds, 600 gifts and three of each item, once per festival.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Snow falls over your city while the festival runs, and the festival has its own button on your home screen.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Events is now its own screen: one featured event at the top, today’s events as cards with their reward and time left, the game modes as tiles, and the week ahead at a glance.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; If the game closes unexpectedly right after starting, the next start uses lighter graphics so the game keeps running.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>The Winter festival: gifts in every fight from 17 December</title>
+      <link>https://www.astosstudio.com/news/winter-festival/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/winter-festival/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>From 17 December to 6 January, Mob Holdout: Mafia Defense celebrates the Winter festival: gifts in every fight, ten rewards, a festival shop, a calendar with twelve doors and the title Winter king.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/winter-festival.jpg" length="144677" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Mob Holdout 0.24: YouTube and TikTok</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-24</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-24</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Follow us (Settings › Help) now also has YouTube and TikTok. Your first visit to each one gives 5 diamonds.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; If Google took long to ask about ads at the first start, there were no ads for the rest of the session. Tapping an ad button now tries again.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The first hint of the prologue appeared under the Wave 1 banner.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Tapping away the tip about diamonds could open the building behind it.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; In the daily bonus, the Today label overlapped the day number and was cut off in French, Russian and Ukrainian.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Before the leaderboard opens at mission 10, the result of the daily challenge said your score was on the daily leaderboard.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; In Japanese, the number of trophies to your next division was cut off on the raid screen.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.23: Version 1.0.2</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-23</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-23</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Version 1.0.2 is out on the App Store and Google Play. New players get every improvement up to this version from the very first launch, and on Android the bars at the top and bottom sit right from the first start.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The ×2 button no longer disappears once you have used it twice today. It stays, greyed out, with back tomorrow.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; With Family VIP you can now also double the night watch with diamonds once the free doubles are used up.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.22: City raids where rank counts</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-22</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-22</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Estate rank counts for much more. An estate of a higher rank is much tougher and hits harder, an estate of a lower rank is easier.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The gate, the towers and the outposts can take almost three times as much, and the defense deals half the damage. Your men last longer, and a raid often takes the full 90 seconds.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The Bodyguard hits harder.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Two new lines in the explanation behind the question mark: estate rank matters, and against a tough estate you send everyone through the middle, because the gate alone is worth two stars.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Messages such as Tower destroyed! sometimes appeared only after the raid. They now show at the moment itself.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The reward message for the Family boss in Mail could not be collected. It now shows what is ready to collect and disappears once you have collected it.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The battle report of a Family boss fight in Mail said Damage 0.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On some phones the 3D city slowly lost sharpness over the days. It now stays sharp.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; After reinstalling the game or moving to a new phone, the game did not ask again whether you want notifications.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.21: Out on Google Play</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-21</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-21</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Mob Holdout: Mafia Defense is out on &amp;lt;a href=&amp;quot;https://play.google.com/store/apps/details?id=com.astosstudio.mobholdout&amp;quot; target=&amp;quot;_blank&amp;quot; rel=&amp;quot;noopener&amp;quot;&amp;gt;Google Play&amp;lt;/a&amp;gt;. Android players start with the language flags, ad privacy and the firmer first start from the very first launch.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout beginner’s guide: 10 tips for your first week</title>
+      <link>https://www.astosstudio.com/news/mob-holdout-beginners-guide/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/mob-holdout-beginners-guide/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>New to Mob Holdout: Mafia Defense? Ten tips for your first week: targets, upgrades and evolutions, your estate, three stars, win streaks, city raids, Capos and families.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/mob-holdout-beginners-guide.jpg" length="99456" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Meet the Capos: eight lieutenants and their super attacks</title>
+      <link>https://www.astosstudio.com/news/meet-the-capos/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/meet-the-capos/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>All eight Capos in Mob Holdout: Mafia Defense: what their super attacks do in battle and in city raids, their perks, and how stars, mastery and hypercharge work.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/meet-the-capos.jpg" length="107508" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>The daily challenge now takes about four minutes</title>
+      <link>https://www.astosstudio.com/news/daily-challenge-update/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/daily-challenge-update/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Update 0.20 took the waves out of the daily challenge in Mob Holdout: Mafia Defense. One endless stream, a threat level that keeps rising and a run of three to five minutes. Here is how it works.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/daily-challenge-update.jpg" length="123687" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>City raids explained: outposts, stars and shields</title>
+      <link>https://www.astosstudio.com/news/city-raids-explained/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/city-raids-explained/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>How city raids in Mob Holdout: Mafia Defense work: picking a target, your squad, lanes and outposts, stars and loot, and how to defend your own estate.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/city-raids-explained.jpg" length="125684" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Behind the scenes: making Mob Holdout</title>
+      <link>https://www.astosstudio.com/news/behind-the-scenes-mob-holdout/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/behind-the-scenes-mob-holdout/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>How a small studio from the Netherlands made Mob Holdout: Mafia Defense: the name, the neon look, a 3D city as the home screen, hand-drawn Capos and a game that stays fair.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/behind-the-scenes-mob-holdout.jpg" length="133462" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Mob Holdout 0.20: A daily challenge without waves</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-20</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-20</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The daily challenge has no waves anymore. Enemies keep coming and the threat rises every 13 seconds, so a run now usually takes 3 to 5 minutes instead of 20 or more.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The first two minutes are light, then the first boss arrives and it gets harder fast. Near the end your wall cannot drop faster than 5% per second, so the last moments are a fight.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Everyone faces the same enemies in the same order. One attempt per day, the rule of the day, the reward and the daily leaderboard stay the same.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The result of the daily challenge showed two Main menu buttons.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; After the last hit of a mission, an upgrade choice sometimes came before the result. The result now comes right away.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; If the app closed in the second after you won your first battle, the welcome chest could be lost.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The buttons on the result of your first battle responded just before the welcome chest opened.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A report of a raid on you could come back in Mail, with its reward, after it had dropped out or after you deleted it.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A battle report said Second chance used when the second chance was offered but not taken.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The time in a battle report could differ by one second from the result screen.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On Android phones with an up-to-date system browser, the top bar sat too low and the bottom bar too high, with an empty strip below it.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Sometimes No ad available appeared while an ad was ready.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; If you took your time in the phone’s own windows on the first start, the game could begin before the city had loaded.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; After a failed attempt to delete your account you were left on an empty screen. You now return to Settings.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; After resetting your progress or deleting your account, the game still responded to taps for a moment before it restarted.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Seven buttons had a label in the wrong language for screen readers.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

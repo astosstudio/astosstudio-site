@@ -13,6 +13,22 @@
       <link>https://www.astosstudio.com/news/</link>
     </image>
     <item>
+      <title>Mob Holdout 0.31: Two buttons, side by side</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-31</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-31</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The While you were away screen now has two buttons of the same size side by side: ×2 and Collect. Each button shows what you get, and a line below tells you how many free ×2 you have left or when it is back.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.30: Keep your streak</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-30</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-30</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; The daily bonus now shows your day streak: a flame with the number of days in a row, your best streak and your freezes. From day 2, the flame also sits under your profile in your city.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Missed a day? A freeze saves your streak. You start with one and earn more by keeping your streak going.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Days 3, 7, 14, 30, 60 and 100 of a streak are milestones, each with a bonus for your season pass.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; From day 2 of a streak, the morning notification tells you which day of your streak is waiting.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Once, after your first city raid, a short screen shows what is waiting for you tomorrow.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Lose the same mission twice and your family sends backup: on your next try you hit harder and your wall holds more. The backup grows if you lose again and is gone once you win. On Normal, up to mission 60.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
       <title>Mob Holdout 0.29: One tap, one action</title>
       <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-29</link>
       <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-29</guid>
@@ -113,14 +129,6 @@
       <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Estate rank counts for much more. An estate of a higher rank is much tougher and hits harder, an estate of a lower rank is easier.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The gate, the towers and the outposts can take almost three times as much, and the defense deals half the damage. Your men last longer, and a raid often takes the full 90 seconds.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The Bodyguard hits harder.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Two new lines in the explanation behind the question mark: estate rank matters, and against a tough estate you send everyone through the middle, because the gate alone is worth two stars.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Messages such as Tower destroyed! sometimes appeared only after the raid. They now show at the moment itself.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The reward message for the Family boss in Mail could not be collected. It now shows what is ready to collect and disappears once you have collected it.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The battle report of a Family boss fight in Mail said Damage 0.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On some phones the 3D city slowly lost sharpness over the days. It now stays sharp.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; After reinstalling the game or moving to a new phone, the game did not ask again whether you want notifications.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Mob Holdout 0.21: Out on Google Play</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-21</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-21</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Mob Holdout: Mafia Defense is out on &amp;lt;a href=&amp;quot;https://play.google.com/store/apps/details?id=com.astosstudio.mobholdout&amp;quot; target=&amp;quot;_blank&amp;quot; rel=&amp;quot;noopener&amp;quot;&amp;gt;Google Play&amp;lt;/a&amp;gt;. Android players start with the language flags, ad privacy and the firmer first start from the very first launch.&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
       <title>Mob Holdout beginner’s guide: 10 tips for your first week</title>
       <link>https://www.astosstudio.com/news/mob-holdout-beginners-guide/</link>
       <guid isPermaLink="true">https://www.astosstudio.com/news/mob-holdout-beginners-guide/</guid>
@@ -164,14 +172,6 @@
       <category>News</category>
       <description>How a small studio from the Netherlands made Mob Holdout: Mafia Defense: the name, the neon look, a 3D city as the home screen, hand-drawn Capos and a game that stays fair.</description>
       <enclosure url="https://www.astosstudio.com/assets/news/behind-the-scenes-mob-holdout.jpg" length="133462" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Mob Holdout 0.20: A daily challenge without waves</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-20</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-20</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The daily challenge has no waves anymore. Enemies keep coming and the threat rises every 13 seconds, so a run now usually takes 3 to 5 minutes instead of 20 or more.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The first two minutes are light, then the first boss arrives and it gets harder fast. Near the end your wall cannot drop faster than 5% per second, so the last moments are a fight.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Everyone faces the same enemies in the same order. One attempt per day, the rule of the day, the reward and the daily leaderboard stay the same.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The result of the daily challenge showed two Main menu buttons.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; After the last hit of a mission, an upgrade choice sometimes came before the result. The result now comes right away.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; If the app closed in the second after you won your first battle, the welcome chest could be lost.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The buttons on the result of your first battle responded just before the welcome chest opened.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A report of a raid on you could come back in Mail, with its reward, after it had dropped out or after you deleted it.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A battle report said Second chance used when the second chance was offered but not taken.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The time in a battle report could differ by one second from the result screen.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On Android phones with an up-to-date system browser, the top bar sat too low and the bottom bar too high, with an empty strip below it.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Sometimes No ad available appeared while an ad was ready.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; If you took your time in the phone’s own windows on the first start, the game could begin before the city had loaded.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; After a failed attempt to delete your account you were left on an empty screen. You now return to Settings.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; After resetting your progress or deleting your account, the game still responded to taps for a moment before it restarted.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Seven buttons had a label in the wrong language for screen readers.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

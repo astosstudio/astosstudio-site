@@ -13,6 +13,14 @@
       <link>https://www.astosstudio.com/news/</link>
     </image>
     <item>
+      <title>Orbit Fuse v7: A new look</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v7</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v7</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Every menu has a new look, with glowing titles, glass panels and clear icons.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; The home screen shows your next goal: the score you need for the next medal, and the skin that comes with it. Tap it to see that skin.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; A green dot on Skins tells you when there’s a skin you can buy.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; A new game over screen, with a big score, your medal progress and tiles for planets, perfect landings and coins. Home and Share sit right next to Play again.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Pause shows your score and your best, with quick buttons for sound and vibration.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; In Skins, a green price means you can buy it now, and medal skins show a lock until you earn them.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Settings is now split into groups. Graphics is a choice of Auto, High and Saver, and your stats (runs, best, average and time played) sit in four tiles.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
       <title>Mob Holdout 0.34: Version 1.0.7</title>
       <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-34</link>
       <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-34</guid>
@@ -27,6 +35,38 @@
       <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
       <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Mob Holdout now speaks Turkish and Indonesian. That makes 16 languages.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; In Turkey and Indonesia, the game picks the language by itself. You can always choose another one in Settings or on the intro screen, each with its own flag.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Already playing in English in one of those countries? The game switches to your own language once.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Turkish and Polish letters are now built into the game’s own fonts, so they look the same on every phone, including the Turkish dotted İ in capitals.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; The notification that another player raided your city now also comes in Turkish and Indonesian.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Orbit Fuse v6: Remove ads, all the way</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v6</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v6</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; With Remove ads, Continue and ×2 coins now work right away, without a video.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On iPhone, the coin counter during a run could hide behind the status bar. It now lines up with the pause button.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Orbit Fuse v5: No more stuck buttons</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v5</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v5</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; If a video couldn’t be shown, Continue, Play again and Play could stop responding until you restarted the game. The game now carries on.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Videos that have been waiting too long are refreshed, so they play more reliably.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Orbit Fuse v4: Which version do I have?</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v4</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v4</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Settings shows the version number at the bottom.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Orbit Fuse v1: Orbit Fuse is here</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v1</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v1</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Orbit a planet, tap to let go and land on the next one before your planet explodes. Miss, and you’re lost in space.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Bronze, Silver, Gold and Platinum medals, each with its own skin.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; 16 skins: 12 to unlock with coins and 4 to earn with medals.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Continue once per run, and double your coins after a run.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Remove ads with a one-time purchase, and restore it on a new device.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Share your score with friends.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Plays on phones and tablets, including iPad. Tablets also work in landscape and split screen.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Graphics settings that adapt to your device.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Mob Holdout 0.32: Day 1 comes first</title>
@@ -51,14 +91,6 @@
       <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
       <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; The daily bonus now shows your day streak: a flame with the number of days in a row, your best streak and your freezes. From day 2, the flame also sits under your profile in your city.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Missed a day? A freeze saves your streak. You start with one and earn more by keeping your streak going.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Days 3, 7, 14, 30, 60 and 100 of a streak are milestones, each with a bonus for your season pass.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; From day 2 of a streak, the morning notification tells you which day of your streak is waiting.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Once, after your first city raid, a short screen shows what is waiting for you tomorrow.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Lose the same mission twice and your family sends backup: on your next try you hit harder and your wall holds more. The backup grows if you lose again and is gone once you win. On Normal, up to mission 60.&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Mob Holdout 0.29: One tap, one action</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-29</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-29</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Tapping the coins above the Districts building in your city opens the district map. On phones, that same tap could also land on the district underneath, and you got the message This district is already yours. The tap now only opens the map.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Mob Holdout FAQ: answers to the most asked questions</title>
@@ -86,38 +118,6 @@
       <category>News</category>
       <description>All enemies and bosses in Mob Holdout: Mafia Defense, from couriers and bodyguards to the Drone Baron and Iron Fist, with the best counter for each, plus the weather and the difficulty levels.</description>
       <enclosure url="https://www.astosstudio.com/assets/news/mob-holdout-enemies-and-bosses.jpg" length="119798" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Mob Holdout 0.28: Version 1.0.4</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-28</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-28</guid>
-      <pubDate>Sun, 13 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Version 1.0.4 is out on the App Store and Google Play. New players get the shorter first battle from the very first launch.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The lessons for the grenade and your Capo only count once the grenade really flies or your Capo really attacks. With nothing to hit, a small group of enemies comes in, so one tap is always enough.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On slower phones, the text of a tip could be missing for the first second, with only the arrow showing. The text now shows straight away.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; After a fresh install, the Attack button could be missing, and the home screen said Win mission 3 · opens Heist instead of opens City raid.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; If the game closes unexpectedly in the first three minutes after starting, the next starts use lighter graphics. Until now that only counted in the first 90 seconds.&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Mob Holdout 0.27: A shorter first battle</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-27</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-27</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The first battle for new players is shorter: three waves at double speed instead of five, without the speed button. You still learn every step, from upgrades and the golden card to the grenade, your Capo and the boss.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On some phones, tips such as Build and Pick a lane in your first city raid stayed see-through or invisible while the game waited for you. They now always show.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; If you took longer than 90 seconds to get back to the question for your name, you got no name and no tutorial that session. The game now keeps waiting.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On a slow phone you could close the panel at the tutorial step for the gate, and skip that step.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Districts and investing are now one scrolling list, so you see far more districts at once.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; There is no Collect button until you own a district.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A question about a district now opens over the map, instead of over the street of the battle.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On Android, the back button during the story before a district battle took you to your city and marked the story as seen. It now takes you back to the map, and you can still watch the story.&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Mob Holdout 0.26: Version 1.0.3</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-26</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-26</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Version 1.0.3 is out on the App Store and Google Play. New players get the Winter festival and every improvement up to version 0.25 from the very first launch.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; On Android, a notification now tells you when another player has raided your city.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Settings › Help now also shows which version of the app you have.&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Mob Holdout 0.25: The Winter festival is coming</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-25</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-25</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; The Winter festival runs from 17 December to 6 January. Every battle and every city raid earns gifts, and the festival fight on the winter street earns the most.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Ten rewards for the gifts you collect, with the title Winter king at the top.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; A festival shop with eight items, from the winter skin and a festival crate to boosts and Capo shards.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; A calendar with twelve doors, from 20 to 31 December. Missed a door? You can still open it the next day.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Double the gifts of a battle by watching an ad on the result screen, up to ten times a day.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; The Winter pack: 200 diamonds, 600 gifts and three of each item, once per festival.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Snow falls over your city while the festival runs, and the festival has its own button on your home screen.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Events is now its own screen: one featured event at the top, today’s events as cards with their reward and time left, the game modes as tiles, and the week ahead at a glance.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; If the game closes unexpectedly right after starting, the next start uses lighter graphics so the game keeps running.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>The Winter festival: gifts in every fight from 17 December</title>

@@ -360,6 +360,9 @@ footer .mark { color: var(--ink); }
 @media (max-width: 480px) { .top nav a:first-child { display: none; } .top { gap: 0.75rem; } .top-end { gap: 0.75rem; } .top nav { gap: 1rem; } }
 @media (max-width: 420px) { .top, .top-end { gap: 0.55rem; } .top nav { gap: 0.8rem; } .top .mark { gap: 0.5rem; } .top .mark b { font-size: 1rem; } }
 @media (max-width: 380px) { .top .mark b { display: none; } }
+/* On phones the language button sits left of the Menu button. Its list hangs from the right edge of that pair,
+   not of the button itself, so it never runs off the left of a narrow screen (ja, ru, uk at 320px; 18 Dec 2026). */
+@media (max-width: 760px) { .top-end { position: relative; } .top-end .langs-menu { position: static; } }
 @media (max-width: 400px) { .duo .card, .ofc { grid-template-columns: 1fr; } .duo .phone, .ofc .phone { width: min(220px, 100%); } }
 /* Long words in a section title (pt: "desenvolvimento") must not make the page wider than a 320px phone:
    a little smaller below 380px, and a grid item may shrink and break a word only if it still does not fit. */

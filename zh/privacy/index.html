@@ -151,21 +151,23 @@
           <tr><td data-label="目的">Orbit Fuse：非个性化广告和防止欺诈</td><td data-label="数据">有限的设备数据、IP 地址（通过 Google）</td><td data-label="法律依据（GDPR）">正当利益（第 6 条第 1 款 (f) 项）</td></tr>
           <tr><td data-label="目的">Orbit Fuse：提供游戏更新</td><td data-label="数据">IP 地址、平台、应用版本（通过 Expo）</td><td data-label="法律依据（GDPR）">正当利益（第 6 条第 1 款 (f) 项）</td></tr>
           <tr><td data-label="目的">Orbit Fuse：排行榜（如果你已登录 Game Center 或 Google Play Games）</td><td data-label="数据">你的分数和玩家资料（通过 Apple 或 Google）</td><td data-label="法律依据（GDPR）">履行合同（第 6 条第 1 款 (b) 项）</td></tr>
+          <tr><td data-label="目的">Orbit Fuse：衡量游戏的玩法（Google Analytics for Firebase，自 1.1.1 版起）</td><td data-label="数据">随机应用 ID、设备型号、系统和应用版本、语言、大致位置、游戏事件（例如一局的开始和结束、分数、看到的广告、购买）</td><td data-label="法律依据（GDPR）">同意（第 6 条第 1 款 (a) 项）；你可以撤回</td></tr>
         </tbody>
       </table>
     </div>
 
     <h2>Orbit Fuse</h2>
-    <p>Orbit Fuse 没有账号，也没有游戏服务器。我们不知道你是谁，游戏也从不向我们发送你的进度。</p>
+    <p>Orbit Fuse 没有账号，也没有游戏服务器。我们不知道你是谁，游戏也从不向我们发送你保存的进度。</p>
     <h3>我们处理的数据</h3>
     <ul>
-      <li><strong>你的进度保留在你的设备上。</strong>你的最高分、金币、皮肤、奖牌和设置只保存在你的手机上。我们永远不会收到它们。删除应用后，它们也会被删除（你手机自身的备份，例如 iCloud 或 Google 备份，可能会依照 Apple 或 Google 的条款包含这些数据）。</li>
+      <li><strong>你的进度保留在你的设备上。</strong>你的最高分、金币、皮肤、奖牌和设置只保存在你的手机上。除下文所述的游戏事件（1.1.1 版起）外，我们永远不会收到它们。删除应用后，它们也会被删除（你手机自身的备份，例如 iCloud 或 Google 备份，可能会依照 Apple 或 Google 的条款包含这些数据）。</li>
       <li><strong>广告。</strong>Orbit Fuse 会展示来自 Google AdMob 的广告：屏幕底部的横幅广告、两局游戏之间偶尔出现的广告，以及可选的奖励视频（用于继续一局游戏或让金币翻倍）。在欧盟和欧洲经济区，游戏会先征求你的同意。未经同意，你会看到非个性化广告；Google 仍可能使用有限的数据（如你的 IP 地址和设备信息）来展示和衡量广告并防止欺诈。在 iPhone 上，游戏会另行询问是否允许为广告目的跟踪你。你可以随时在 iPhone 的 <em>设置 › 隐私与安全性 › 跟踪</em> 中更改。在法律有此要求的地区，你可以在游戏的 <em>Settings › Privacy options</em> 中更改你的广告选择。我们不会向 Google 提供任何我们自己的标识符。</li>
       <li><strong>去除广告（<em>Remove ads</em>）。</strong>该购买通过 Apple 或 Google 付款。RevenueCat 代我们处理这项购买：它会收到商品、商店的交易信息、价格和币种、你的 IP 地址、基本设备信息（如操作系统和应用版本）以及应用生成的随机 ID。这样，<em>Remove ads</em> 就能在你的设备上生效，你也可以通过 <em>Settings › Restore purchases</em> 恢复它。我们永远不会收到你的支付信息，而且该随机 ID 与你的姓名没有关联。</li>
       <li><strong>游戏更新。</strong>应用会向 Expo 查询是否有更新版本的游戏，并下载它。Expo 会收到你的 IP 地址和技术信息，例如平台和应用版本。</li>
       <li><strong>排行榜。</strong>如果你已登录 Game Center（iPhone 和 iPad）或 Google Play Games（Android），Orbit Fuse 会把你的分数发送到 Apple 或 Google 的排行榜，并从那里读取你自己的最高分，这样你重新安装游戏或在其他设备上玩时，最高分会恢复。其他玩家可以在那里看到你的分数，以及你在 Game Center 或 Play Games 中的名称和头像。登录由 Apple 或 Google 负责，适用它们自己的条款和隐私政策；我们绝不会收到你的名称、账号或分数。如果你没有登录，可以照常游戏，你的分数会保留在你的设备上。你可以在 iPhone 或 iPad 的 <em>设置 › Game Center</em> 中，或在 Google Play Games 应用中退出登录或更改谁能看到你的个人资料。</li>
+      <li><strong>衡量游戏的玩法（自 1.1.1 版起）。</strong>自 1.1.1 版起，Orbit Fuse 在 iPhone、iPad 和 Android 上使用 Google Analytics for Firebase。它会记录游戏首次打开的时间、会话和游戏时长，以及游戏事件，例如一局的开始和结束、你的分数、奖牌、你看到的可选视频和广告以及购买，同时记录随机应用 ID、设备型号、系统和应用版本、语言以及大致位置（根据 IP 地址推断的国家或地区）。我们用这些数据了解游戏的玩法并加以改进。在欧盟、欧洲经济区、英国和瑞士，只有在你首次启动时在同意窗口中同意后才会进行；你可以在 Settings › Privacy options 中更改选择。如果不同意，Firebase 只会收到不含应用 ID 的计数。我们不会将你的姓名、Game Center 或 Play Games 个人资料或你输入的任何内容发送给 Firebase。</li>
     </ul>
-    <p>Orbit Fuse 不会向我们发送游戏统计数据、崩溃报告或你输入的任何内容。</p>
+    <p>Orbit Fuse 不会向我们发送崩溃报告或你输入的任何内容。</p>
 
     <h2>本网站</h2>
     <p>本网站不使用 Cookie，也不使用第三方跟踪器。字体由本网站自行提供。本网站由 GitHub（GitHub Pages）托管，GitHub 会在服务器日志中处理你的 IP 地址，以提供和保护本网站。</p>
@@ -180,7 +182,7 @@
       <li><strong>Supabase</strong>：游戏服务器、数据库和网站统计，位于欧盟（法兰克福）。数据处理者。</li>
       <li><strong>RevenueCat</strong>：处理购买和订阅，美国。数据处理者。</li>
       <li><strong>Google（AdMob）</strong>：广告。对于个性化广告，Google 作为独立的数据控制者；请参阅 <a href="https://policies.google.com/privacy?hl=zh-CN" rel="noopener">Google 隐私政策</a>。在 Mob Holdout 中，对于奖励广告，Google 还会收到你的随机玩家 ID，用于向我们的服务器确认该广告；Orbit Fuse 不会这样做。</li>
-      <li><strong>Google（Firebase）</strong>：iPhone 版 Mob Holdout 中的 Google Analytics for Firebase，用于衡量应用的使用情况以及我们在 Google Ads 中的广告带来的安装，美国。就 Google Analytics 而言，Google 是我们的数据处理者；就在 Google Ads 中衡量广告而言，Google 是独立控制者；请参阅 <a href="https://policies.google.com/privacy?hl=zh-CN" rel="noopener">Google 隐私权政策</a>。</li>
+      <li><strong>Google（Firebase）</strong>：iPhone 版 Mob Holdout 和 Orbit Fuse（自 1.1.1 版起）中的 Google Analytics for Firebase，用于衡量应用的使用情况以及我们在 Google Ads 中的广告带来的安装，美国。就 Google Analytics 而言，Google 是我们的数据处理者；就在 Google Ads 中衡量广告而言，Google 是独立控制者；请参阅 <a href="https://policies.google.com/privacy?hl=zh-CN" rel="noopener">Google 隐私权政策</a>。</li>
       <li><strong>Apple 和 Google</strong>：应用商店和付款，各自作为独立的数据控制者。</li>
       <li><strong>Apple（Game Center）</strong>：iPhone 和 iPad 上 Orbit Fuse 的排行榜，前提是你已登录 Game Center。Apple 作为独立的数据控制者；请参阅 <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隐私政策</a>。</li>
       <li><strong>Google（Play Games）</strong>：Android 上 Orbit Fuse 的排行榜，前提是你已登录 Google Play Games。Google 作为独立的数据控制者；请参阅 <a href="https://policies.google.com/privacy?hl=zh-CN" rel="noopener">Google 隐私政策</a>。</li>
@@ -207,7 +209,7 @@
       <li>奖励的每日计数：14 天。已确认的广告：30 天。</li>
       <li>公平游戏记录（被记录或被恢复的内容）：90 天。</li>
       <li>推送地址：直到你关闭通知，或在最后一次更新后 120 天。已发送通知的记录：30 天。</li>
-      <li>Google Analytics for Firebase（iPhone 版 Mob Holdout）：Google 最多保留详细数据 14 个月。</li>
+      <li>Google Analytics for Firebase（iPhone 版 Mob Holdout 和 Orbit Fuse）：Google 最多保留详细数据 14 个月。</li>
     </ul>
     <p>你可以在 <em>Settings › Delete account and data</em> 中自行删除所有内容。这会立即从我们的服务器上删除：你的账号、进度、分数、家族数据、消息设置、屏蔽记录、游戏统计、游戏结果、你的消息（包括与其他玩家的对话），以及你提交的举报和针对你的举报。这还会删除你的公开资料、庄园和突袭、邀请码和邀请、钻石余额和记录、我们记录的购买、奖励和公平游戏的记录，以及你设备的推送地址。如果你是家族领袖，领导权会移交给等级最高的成员。了解更多关于<a href="/zh/delete-account/">删除账号</a>的信息。</p>
     <p>购买记录会保留在 Apple 或 Google 处，因为它们属于你的商店账号。请在 App Store 或 Google Play 的设置中取消订阅；删除游戏账号不会取消订阅。</p>

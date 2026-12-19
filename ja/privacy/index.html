@@ -151,21 +151,23 @@
           <tr><td data-label="目的">Orbit Fuse：パーソナライズされていない広告と不正防止</td><td data-label="データ">限られた端末データ、IP アドレス（Google 経由）</td><td data-label="法的根拠（GDPR）">正当な利益（第6条1項(f)）</td></tr>
           <tr><td data-label="目的">Orbit Fuse：ゲームのアップデートの配信</td><td data-label="データ">IP アドレス、プラットフォーム、アプリのバージョン（Expo 経由）</td><td data-label="法的根拠（GDPR）">正当な利益（第6条1項(f)）</td></tr>
           <tr><td data-label="目的">Orbit Fuse：ランキング（Game Center または Google Play Games にサインインしている場合）</td><td data-label="データ">スコアとプレイヤープロフィール（Apple または Google 経由）</td><td data-label="法的根拠（GDPR）">契約の履行（第6条1項(b)）</td></tr>
+          <tr><td data-label="目的">Orbit Fuse：ゲームの遊ばれ方の測定（Google Analytics for Firebase、バージョン 1.1.1 以降）</td><td data-label="データ">ランダムなアプリ ID、端末のモデル、OS とアプリのバージョン、言語、おおよその位置、ゲーム内イベント（ゲームの開始と終了、スコア、表示された広告、購入など）</td><td data-label="法的根拠（GDPR）">同意（第6条1項(a)）。撤回できます</td></tr>
         </tbody>
       </table>
     </div>
 
     <h2>Orbit Fuse</h2>
-    <p>Orbit Fuse にはアカウントもゲームサーバーもありません。当社はお客様が誰なのかを知らず、ゲームがお客様の進行状況を当社に送ることもありません。</p>
+    <p>Orbit Fuse にはアカウントもゲームサーバーもありません。当社はお客様が誰なのかを知らず、ゲームが保存された進行状況を当社に送ることもありません。</p>
     <h3>取り扱うデータ</h3>
     <ul>
-      <li><strong>進行状況は端末に保存されます。</strong>ベストスコア、コイン、スキン、メダル、設定はお客様の携帯電話にのみ保存され、当社が受け取ることはありません。アプリを削除すると、これらも削除されます（iCloud や Google などの携帯電話自体のバックアップには、Apple または Google の規約に基づいて含まれる場合があります）。</li>
+      <li><strong>進行状況は端末に保存されます。</strong>ベストスコア、コイン、スキン、メダル、設定はお客様の携帯電話にのみ保存され、下記のゲームイベント（バージョン 1.1.1 以降）を除き、当社が受け取ることはありません。アプリを削除すると、これらも削除されます（iCloud や Google などの携帯電話自体のバックアップには、Apple または Google の規約に基づいて含まれる場合があります）。</li>
       <li><strong>広告。</strong>Orbit Fuse では Google AdMob の広告を表示します。画面下部のバナー広告、ときどきプレイとプレイの合間に表示される広告、そして任意のリワード動画（プレイを続けるため、またはコインを2倍にするため）です。EU および EEA では、ゲームはまずお客様の同意を求めます。同意がない場合はパーソナライズされていない広告が表示されますが、Google は広告の表示・測定や不正防止のために、IP アドレスや端末情報などの限られたデータを使用することがあります。iPhone では、広告のためのトラッキングを許可するかどうかを別途確認します。この設定は iPhone の <em>設定 › プライバシーとセキュリティ › トラッキング</em> でいつでも変更できます。法律で求められる地域では、ゲーム内の <em>Settings › Privacy options</em> で広告に関する選択を変更できます。当社独自の識別子を Google に渡すことはありません。</li>
       <li><strong>広告の削除（<em>Remove ads</em>）。</strong>この購入の支払いは Apple または Google を通じて行われます。RevenueCat が当社に代わって購入を処理し、商品、ストアの取引情報、価格と通貨、IP アドレス、基本的な端末情報（オペレーティングシステムやアプリのバージョンなど）、アプリが作成するランダムな ID を受け取ります。これにより、<em>Remove ads</em> がお客様の端末で有効になり、<em>Settings › Restore purchases</em> で復元できます。お支払い情報を受け取ることは一切なく、ランダムな ID がお客様の名前と結び付けられることもありません。</li>
       <li><strong>ゲームのアップデート。</strong>アプリは Expo に新しいバージョンのゲームがあるかを確認し、ダウンロードします。その際、Expo は IP アドレスと、プラットフォームやアプリのバージョンなどの技術情報を受け取ります。</li>
       <li><strong>ランキング。</strong>Game Center（iPhone と iPad）または Google Play Games（Android）にサインインしている場合、Orbit Fuse はスコアを Apple または Google のランキングに送信し、そこからお客様自身のベストスコアを読み込みます。これにより、ゲームを再インストールしたときや別の端末でプレイしたときにもベストスコアが戻ります。他のプレイヤーは、そこでお客様のスコアを、Game Center または Play Games の名前と写真とともに見ることができます。サインインは Apple または Google が、それぞれの規約とプライバシーポリシーに基づいて処理します。当社がお客様の名前、アカウント、スコアを受け取ることはありません。サインインしていない場合も通常どおりプレイでき、スコアはお客様の端末に保存されたままです。サインアウトやプロフィールの公開範囲の変更は、iPhone または iPad の <em>設定 › Game Center</em>、または Google Play Games アプリで行えます。</li>
+      <li><strong>ゲームの遊ばれ方の測定（バージョン 1.1.1 以降）。</strong>バージョン 1.1.1 以降、Orbit Fuse は iPhone、iPad、Android で Google Analytics for Firebase を使用します。ゲームを初めて開いた時刻、セッションとプレイ時間、そしてゲームの開始と終了、スコア、メダル、表示された任意の動画と広告、購入などのゲーム内イベントを、ランダムなアプリ ID、端末のモデル、OS とアプリのバージョン、言語、おおよその位置（IP アドレスから推定した国または地域）とともに記録します。これはゲームの遊ばれ方を把握し、改善するために使います。EU、EEA、英国、スイスでは、初回起動時の同意画面で同意した場合にのみ行われます。選択は Settings › Privacy options で変更できます。同意がない場合、Firebase はアプリ ID のない集計のみを受け取ります。お名前、Game Center や Play Games のプロフィール、入力した内容は Firebase に送信しません。</li>
     </ul>
-    <p>Orbit Fuse は、プレイ統計、クラッシュレポート、お客様が入力した内容を当社に送信しません。</p>
+    <p>Orbit Fuse は、クラッシュレポートやお客様が入力した内容を当社に送信しません。</p>
 
     <h2>このウェブサイト</h2>
     <p>このウェブサイトは Cookie も第三者のトラッカーも使用していません。フォントはこのサイト自体から配信しています。サイトは GitHub（GitHub Pages）でホストされており、GitHub はサイトの配信と保護のためにサーバーログで IP アドレスを処理します。</p>
@@ -180,7 +182,7 @@
       <li><strong>Supabase</strong>：ゲームサーバー、データベース、ウェブサイト統計。EU（フランクフルト）。処理者。</li>
       <li><strong>RevenueCat</strong>：購入とサブスクリプションの処理。米国。処理者。</li>
       <li><strong>Google（AdMob）</strong>：広告。パーソナライズ広告については、Google が独立した管理者となります。<a href="https://policies.google.com/privacy?hl=ja" rel="noopener">Google のプライバシーポリシー</a>をご覧ください。Mob Holdout のリワード広告では、広告を当社のサーバーに確認するため、Google はお客様のランダムなプレイヤー ID も受け取ります。Orbit Fuse ではこれを行いません。</li>
-      <li><strong>Google（Firebase）</strong>：iPhone 版 Mob Holdout の Google Analytics for Firebase。アプリの利用状況と、Google 広告での当社の広告によるインストールを測定します。米国。Google Analytics については Google は当社の処理者であり、Google 広告での広告の測定については独立した管理者です。<a href="https://policies.google.com/privacy?hl=ja" rel="noopener">Google のプライバシー ポリシー</a>をご覧ください。</li>
+      <li><strong>Google（Firebase）</strong>：iPhone 版 Mob Holdout と Orbit Fuse（バージョン 1.1.1 以降）の Google Analytics for Firebase。アプリの利用状況と、Google 広告での当社の広告によるインストールを測定します。米国。Google Analytics については Google は当社の処理者であり、Google 広告での広告の測定については独立した管理者です。<a href="https://policies.google.com/privacy?hl=ja" rel="noopener">Google のプライバシー ポリシー</a>をご覧ください。</li>
       <li><strong>Apple と Google</strong>：アプリストアと支払い。それぞれが独立した管理者です。</li>
       <li><strong>Apple（Game Center）</strong>：iPhone と iPad の Orbit Fuse のランキング（Game Center にサインインしている場合）。Apple は独立した管理者です。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple のプライバシーポリシー</a>をご覧ください。</li>
       <li><strong>Google（Play Games）</strong>：Android の Orbit Fuse のランキング（Google Play Games にサインインしている場合）。Google は独立した管理者です。<a href="https://policies.google.com/privacy?hl=ja" rel="noopener">Google のプライバシーポリシー</a>をご覧ください。</li>
@@ -207,7 +209,7 @@
       <li>報酬の1日ごとのカウント：14日間。確認された広告：30日間。</li>
       <li>公正なプレイの記録（記録された内容または元に戻された内容）：90日間。</li>
       <li>プッシュアドレス：通知をオフにするまで、または最後の更新から120日間。送信した通知の記録：30日間。</li>
-      <li>Google Analytics for Firebase（iPhone 版 Mob Holdout）：Google は詳細なデータを最長 14 か月間保持します。</li>
+      <li>Google Analytics for Firebase（iPhone 版 Mob Holdout と Orbit Fuse）：Google は詳細なデータを最長 14 か月間保持します。</li>
     </ul>
     <p><em>Settings › Delete account and data</em> から、すべてをご自身で削除できます。これにより、アカウント、進行状況、スコア、ファミリーのデータ、メッセージ設定、ブロック、ゲーム統計、ゲーム結果、メッセージ（他のプレイヤーとの会話を含む）、そしてお客様が行った通報とお客様に関する通報が、当社のサーバーから直ちに削除されます。あわせて、公開プロフィール、屋敷とレイド、招待コードと招待、ダイヤの残高と記録、当社が記録した購入、報酬と公正なプレイの記録、端末のプッシュアドレスも削除されます。ファミリーのリーダーである場合、リーダーは最もランクの高いメンバーに引き継がれます。詳しくは<a href="/ja/delete-account/">アカウントの削除</a>をご覧ください。</p>
     <p>購入履歴はストアのアカウントの一部であるため、Apple または Google に残ります。サブスクリプションは App Store または Google Play の設定で解約してください。ゲームのアカウントを削除しても解約にはなりません。</p>

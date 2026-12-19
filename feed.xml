@@ -6,91 +6,91 @@
     <description>News, guides and patch notes from AstosStudio, the independent studio behind Mob Holdout: Mafia Defense.</description>
     <language>en</language>
     <atom:link href="https://www.astosstudio.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0100</lastBuildDate>
     <image>
       <url>https://www.astosstudio.com/apple-touch-icon.png</url>
       <title>AstosStudio: news and patch notes</title>
       <link>https://www.astosstudio.com/news/</link>
     </image>
     <item>
-      <title>Orbit Fuse v7: A new look</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v7</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v7</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Orbit Fuse v18: Fresh start on Android</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v18</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v18</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Every menu has a new look, with glowing titles, glass panels and clear icons.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; The home screen shows your next goal: the score you need for the next medal, and the skin that comes with it. Tap it to see that skin.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; A green dot on Skins tells you when there’s a skin you can buy.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; A new game over screen, with a big score, your medal progress and tiles for planets, perfect landings and coins. Home and Share sit right next to Play again.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Pause shows your score and your best, with quick buttons for sound and vibration.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; In Skins, a green price means you can buy it now, and medal skins show a lock until you earn them.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Settings is now split into groups. Graphics is a choice of Auto, High and Saver, and your stats (runs, best, average and time played) sit in four tiles.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; New downloads start with the latest version of the game right away.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Now and then, after a great run, the game asks if you’d like to rate it.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Mob Holdout 0.34: Version 1.0.7</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-34</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-34</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Orbit Fuse v16: Truly ad-free</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v16</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v16</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Version 1.0.7 is out on the App Store and Google Play. New players get Turkish and Indonesian, the day streak and every improvement up to this version from the very first launch.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Mob Holdout is now also on the App Store in the Netherlands, Belgium, Germany, France and the rest of the EU.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; During your 10 ad-free minutes, Continue and ×2 now work right away, without a video.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Mob Holdout 0.33: Two new languages</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-33</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-33</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Orbit Fuse v15: More play, fewer interruptions</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v15</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v15</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Mob Holdout now speaks Turkish and Indonesian. That makes 16 languages.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; In Turkey and Indonesia, the game picks the language by itself. You can always choose another one in Settings or on the intro screen, each with its own flag.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Already playing in English in one of those countries? The game switches to your own language once.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Turkish and Polish letters are now built into the game’s own fonts, so they look the same on every phone, including the Turkish dotted İ in capitals.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; The notification that another player raided your city now also comes in Turkish and Indonesian.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; When an ad break comes up, you can watch a video to the end instead and play the next 10 minutes without any ads. The time left shows on the home and game over screens.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Orbit Fuse v6: Remove ads, all the way</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v6</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v6</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Mob Holdout 0.36: Version 1.0.8</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-36</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-36</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; With Remove ads, Continue and ×2 coins now work right away, without a video.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On iPhone, the coin counter during a run could hide behind the status bar. It now lines up with the pause button.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Version 1.0.8 is out on the App Store and Google Play. New players get the more reliable videos from the very first launch.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Orbit Fuse v5: No more stuck buttons</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v5</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v5</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Mob Holdout 0.35: Videos that don’t keep you waiting</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-35</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-35</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; If a video couldn’t be shown, Continue, Play again and Play could stop responding until you restarted the game. The game now carries on.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Videos that have been waiting too long are refreshed, so they play more reliably.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; If a video couldn’t be shown, the game could keep you waiting for minutes, for example at your second chance. Now you can carry on within seconds.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; A video that was loaded a long time ago is replaced by a fresh one, so videos play more reliably.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Orbit Fuse v4: Which version do I have?</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v4</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v4</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Orbit Fuse v14: Smoother reviews</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v14</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v14</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Settings shows the version number at the bottom.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A crash that could happen on the home screen after a new best score.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Orbit Fuse v1: Orbit Fuse is here</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v1</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v1</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Orbit Fuse v13: Startup fix</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v13</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v13</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Orbit a planet, tap to let go and land on the next one before your planet explodes. Miss, and you’re lost in space.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Bronze, Silver, Gold and Platinum medals, each with its own skin.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; 16 skins: 12 to unlock with coins and 4 to earn with medals.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Continue once per run, and double your coins after a run.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Remove ads with a one-time purchase, and restore it on a new device.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Share your score with friends.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Plays on phones and tablets, including iPad. Tablets also work in landscape and split screen.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Graphics settings that adapt to your device.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The game could close by itself right after the home screen appeared.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Mob Holdout 0.32: Day 1 comes first</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-32</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-32</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Orbit Fuse v12: Rate the game</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v12</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v12</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On your first day, the Come back tomorrow window said Day 1 with a streak of 1, because you had not seen the daily bonus yet. The game now gives you the daily bonus of day 1 first, and the window then shows day 2 and a streak of 2.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Rate Orbit Fuse from Settings: a quick way to leave a review in the App Store or on Google Play.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Mob Holdout 0.31: Two buttons, side by side</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-31</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-31</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Orbit Fuse v11: Time to update</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v11</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v11</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The While you were away screen now has two buttons of the same size side by side: ×2 and Collect. Each button shows what you get, and a line below tells you how many free ×2 you have left or when it is back.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Still on version 1.0.0? The game now asks you to update to the latest version, with leaderboards. Your progress and Remove ads stay.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Mob Holdout 0.30: Keep your streak</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-30</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-30</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Orbit Fuse v10: Leaderboard on every Android device</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v10</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v10</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; The daily bonus now shows your day streak: a flame with the number of days in a row, your best streak and your freezes. From day 2, the flame also sits under your profile in your city.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Missed a day? A freeze saves your streak. You start with one and earn more by keeping your streak going.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Days 3, 7, 14, 30, 60 and 100 of a streak are milestones, each with a bonus for your season pass.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; From day 2 of a streak, the morning notification tells you which day of your streak is waiting.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Once, after your first city raid, a short screen shows what is waiting for you tomorrow.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Lose the same mission twice and your family sends backup: on your next try you hit harder and your wall holds more. The backup grows if you lose again and is gone once you win. On Normal, up to mission 60.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On some Android devices, the Leaderboard button didn’t show up on the home screen.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Mob Holdout FAQ: answers to the most asked questions</title>

@@ -6,12 +6,71 @@
     <description>News, guides and patch notes from AstosStudio, the independent studio behind Mob Holdout: Mafia Defense.</description>
     <language>en</language>
     <atom:link href="https://www.astosstudio.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0100</lastBuildDate>
     <image>
       <url>https://www.astosstudio.com/apple-touch-icon.png</url>
       <title>AstosStudio: news and patch notes</title>
       <link>https://www.astosstudio.com/news/</link>
     </image>
+    <item>
+      <title>Orbit Fuse v23: Share with friends</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v23</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v23</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; When you share your score, the message now includes a link, so friends can find the game right away.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.38: Challenge friends with a link</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-38</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-38</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; When you share a challenge from Family › Your crew › Challenge, your friend now gets a link with your code. Tapping it opens the challenge in Mob Holdout, or shows where to get the game.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.37: Version 1.0.10</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-37</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-37</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; New players could get stuck after building the Wine cellar or the Armory: buying buildings stopped working until the game was restarted. This is fixed from the very first launch.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; After a clear win, like a won mission or a raid with two stars, the game may now ask if you’d like to rate it. Never during a fight, and never in the middle of something else.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Orbit Fuse tips: 8 ways to land more planets and beat your record</title>
+      <link>https://www.astosstudio.com/news/orbit-fuse-tips/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/orbit-fuse-tips/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Eight Orbit Fuse tips to beat your record: read the fuse, time your release, aim for Perfect landings, lead moving planets and reach every medal.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/orbit-fuse-tips.jpg" length="61031" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>How to play Orbit Fuse: tap, let go, land</title>
+      <link>https://www.astosstudio.com/news/orbit-fuse-how-to-play/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/orbit-fuse-how-to-play/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>How to play Orbit Fuse, the free one-tap space game for iPhone and Android: let go, land before the fuse burns out, chain Perfects, earn medals and skins.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/orbit-fuse-how-to-play.jpg" length="68438" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Orbit Fuse FAQ: answers to the most asked questions</title>
+      <link>https://www.astosstudio.com/news/orbit-fuse-faq/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/orbit-fuse-faq/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Orbit Fuse FAQ: is it free, does it work offline, which devices, how leaderboards, medals and skins work, removing ads and restoring purchases.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/orbit-fuse-faq.jpg" length="86080" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Orbit Fuse v22: Version 1.1.1</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v22</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v22</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; On iPhone and iPad too: now and then, after a great run, the game asks if you’d like to rate it.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Orbit Fuse v18: Fresh start on Android</title>
       <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v18</link>
@@ -59,38 +118,6 @@
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
       <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A crash that could happen on the home screen after a new best score.&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Orbit Fuse v13: Startup fix</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v13</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v13</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The game could close by itself right after the home screen appeared.&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Orbit Fuse v12: Rate the game</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v12</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v12</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Rate Orbit Fuse from Settings: a quick way to leave a review in the App Store or on Google Play.&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Orbit Fuse v11: Time to update</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v11</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v11</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Still on version 1.0.0? The game now asks you to update to the latest version, with leaderboards. Your progress and Remove ads stay.&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Orbit Fuse v10: Leaderboard on every Android device</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v10</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v10</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On some Android devices, the Leaderboard button didn’t show up on the home screen.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Mob Holdout FAQ: answers to the most asked questions</title>

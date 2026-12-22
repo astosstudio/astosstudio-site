@@ -13,12 +13,60 @@
       <link>https://www.astosstudio.com/news/</link>
     </image>
     <item>
+      <title>Orbit Fuse v33: Loose ends</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v33</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v33</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The picture also stays sharp when Low Power Mode comes on in the middle of a session.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Buying Remove ads from the ad break: if the store does not answer, your choices come back by themselves instead of leaving you waiting.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A run is also kept when the app is closed right after you leave it.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Orbit Fuse v32: Nothing gets lost</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v32</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v32</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Leaving a run with Pause and Home now counts it: your score, your record and what you collected are kept, also when the app closes while you are away.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The picture no longer turns blurry on an iPhone in Low Power Mode.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Opened the game without a connection? Videos for Continue and other extras now come back on their own once you are online.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A system window on “Tap to start” no longer sends you to the pause screen.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The daily gift can no longer be claimed by accident while its video is loading.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Home waits while a video is loading, so a video never plays for nothing.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Orbit Fuse v31: Tap means go</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v31</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v31</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Nothing moves until you tap: the ship now waits for you on “Tap to start” and after a pause.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Once you know the game, Play starts your run right away.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Coins now sit on the line of a great shot, so going for a coin no longer costs you the landing.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; After a pause, the ship no longer keeps circling while the fuse stands still.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Orbit Fuse v30: Videos that start when you tap</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v30</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v30</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Reward videos start more reliably on slow connections. If a video is still loading, the game waits a moment instead of saying there is no ad.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A small text mix-up on the button after a bonus video.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Orbit Fuse v29: Fair ad breaks and daily gifts</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v29</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v29</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Ad breaks now come at the end of a run, never right after you tap Play.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; At an ad break, you choose: watch a video and play 10 minutes without ads, or take the regular ad. The buttons say exactly what happens.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Every video you choose to watch skips your next ad break.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Daily gift: a gift waits for you every day you come back.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Short on coins for a skin? Get coins with a video, or try the skin for a few runs first.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; See how close you are to your next skin, on the home screen and after every run.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
       <title>Orbit Fuse v28: Version 1.1.3</title>
       <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v28</link>
       <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v28</guid>
       <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
       <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Want a nudge? Say yes and you get a little note when you haven’t played for a day. Switch it off anytime in Settings.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; New players jump straight into their first run, with the gentler start, from the very first launch.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.43: Nothing goes missing</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-43</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-43</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A hiccup while signing in no longer starts you on a new, empty account.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Skins, achievements and records that could go missing while the game loads now stay where they are.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The city now opens with the camera in the right place.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The menu runs more smoothly.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Video buttons only take a rest after two tries that fail, and only for a short while.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Mob Holdout 0.42: Smoother on more phones</title>
@@ -45,52 +93,211 @@
       <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Missions 1, 2 and 3 now play at 2× speed for everyone, so you get through your first missions quicker.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; After you choose your name, your city appears faster.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Orbit Fuse v27: A gentler start</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v27</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v27</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The first planets are bigger, closer together and give you more time before they blow up.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Early planets glow softly: fly into the glow and the planet pulls you in.&lt;/li&gt;&lt;/ul&gt;</description>
+      <title>What is a lane defense game? The genre explained, with Mob Holdout</title>
+      <link>https://www.astosstudio.com/news/what-is-a-lane-defense-game/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/what-is-a-lane-defense-game/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>What is a lane defense game? How lane defense differs from tower defense, why it suits phones, what makes a good one, and how Mob Holdout plays it.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/what-is-a-lane-defense-game.jpg" length="114447" type="image/jpeg"/>
     </item>
     <item>
-      <title>Orbit Fuse v25: Jump right in</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v25</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v25</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; New players start their first run right away.&lt;/li&gt;&lt;/ul&gt;</description>
+      <title>All 16 Orbit Fuse skins, and how to unlock them</title>
+      <link>https://www.astosstudio.com/news/orbit-fuse-skins/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/orbit-fuse-skins/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Orbit Fuse skins and medals: all 16 skins with their looks, which four come with the Bronze, Silver, Gold and Platinum medals, and how to try and equip one.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/orbit-fuse-skins.jpg" length="85243" type="image/jpeg"/>
     </item>
     <item>
-      <title>Orbit Fuse v23: Share with friends</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v23</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v23</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; When you share your score, the message now includes a link, so friends can find the game right away.&lt;/li&gt;&lt;/ul&gt;</description>
+      <title>Orbit Fuse settings: sound, graphics, reminders and purchases</title>
+      <link>https://www.astosstudio.com/news/orbit-fuse-settings/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/orbit-fuse-settings/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Orbit Fuse settings explained: sound and vibration, the Auto, High and Saver graphics, Low Power Mode, reminders, restoring purchases and your stats.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/orbit-fuse-settings.jpg" length="80720" type="image/jpeg"/>
     </item>
     <item>
-      <title>Mob Holdout 0.39: Into your first fight faster</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-39</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-39</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; New players get into their first fight sooner. On slower phones, the loading screen is gone after about 12 seconds instead of 19.&lt;/li&gt;&lt;/ul&gt;</description>
+      <title>How scoring works in Orbit Fuse: Perfect landings, streaks and records</title>
+      <link>https://www.astosstudio.com/news/orbit-fuse-perfect-landings/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/orbit-fuse-perfect-landings/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Orbit Fuse score explained: points per planet, what counts as a Perfect landing, how streaks add up to six points a planet, moving planets and the record flag.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/orbit-fuse-perfect-landings.jpg" length="61476" type="image/jpeg"/>
     </item>
     <item>
-      <title>Mob Holdout 0.38: Challenge friends with a link</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-38</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-38</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; When you share a challenge from Family › Your crew › Challenge, your friend now gets a link with your code. Tapping it opens the challenge in Mob Holdout, or shows where to get the game.&lt;/li&gt;&lt;/ul&gt;</description>
+      <title>Orbit Fuse leaderboards explained: Game Center and Google Play Games</title>
+      <link>https://www.astosstudio.com/news/orbit-fuse-leaderboards/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/orbit-fuse-leaderboards/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Orbit Fuse leaderboard guide: how to open it, how to sign in with Game Center or Google Play Games, what comes back on a new phone and how to share your score.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/orbit-fuse-leaderboards.jpg" length="70155" type="image/jpeg"/>
     </item>
     <item>
-      <title>Mob Holdout 0.37: Version 1.0.10</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-37</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-37</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; New players could get stuck after building the Wine cellar or the Armory: buying buildings stopped working until the game was restarted. This is fixed from the very first launch.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; After a clear win, like a won mission or a raid with two stars, the game may now ask if you’d like to rate it. Never during a fight, and never in the middle of something else.&lt;/li&gt;&lt;/ul&gt;</description>
+      <title>Orbit Fuse for beginners: what happens in your first runs</title>
+      <link>https://www.astosstudio.com/news/orbit-fuse-beginners-guide/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/orbit-fuse-beginners-guide/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Orbit Fuse for beginners: how your first run starts, why nothing moves until you tap, how the gentle first planets help you, and how to earn your first medal.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/orbit-fuse-beginners-guide.jpg" length="68865" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Orbit Fuse: 2,000 downloads in its first week</title>
+      <link>https://www.astosstudio.com/news/orbit-fuse-2000-downloads/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/orbit-fuse-2000-downloads/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Orbit Fuse passed 2,000 downloads today, a week after launch. A thank you, and how your feedback already changed the game: a gentler start and no more moving before you tap.</description>
+      <enclosure url="https://www.astosstudio.com/assets/press/orbit-fuse/og-orbit-fuse.jpg" length="55332" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>What makes a good one-tap game? Lessons from making Orbit Fuse</title>
+      <link>https://www.astosstudio.com/news/one-tap-games/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/one-tap-games/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>What makes a good one tap game for iPhone and Android? The rules we used for Orbit Fuse, our planet hop game: one input, timing, a visible timer, short runs.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/one-tap-games.jpg" length="61964" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>How to get three stars in Mob Holdout: your wall, turret and weather</title>
+      <link>https://www.astosstudio.com/news/mob-holdout-wall-and-stars/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/mob-holdout-wall-and-stars/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>How stars work in Mob Holdout and how to get three on every mission: protect your wall, choose your turret, use your win streak and read the weather.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/mob-holdout-wall-and-stars.jpg" length="119329" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Every upgrade card in Mob Holdout, and how to build a strong run</title>
+      <link>https://www.astosstudio.com/news/mob-holdout-upgrades-guide/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/mob-holdout-upgrades-guide/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>All 15 upgrade cards in Mob Holdout: what each one does, Rare and Legendary cards, rerolls, the best picks per threat and how to plan a build around them.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/mob-holdout-upgrades-guide.jpg" length="115768" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Sal’s shop explained: all 18 permanent upgrades, turrets and skins</title>
+      <link>https://www.astosstudio.com/news/mob-holdout-shop-upgrades/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/mob-holdout-shop-upgrades/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Everything in Sal’s shop in Mob Holdout: all 18 permanent upgrades and what they do, turrets, skins, boosts and which upgrades to buy first.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/mob-holdout-shop-upgrades.jpg" length="134749" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Mob Holdout settings guide: language, graphics, account and support</title>
+      <link>https://www.astosstudio.com/news/mob-holdout-settings-guide/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/mob-holdout-settings-guide/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Every Mob Holdout setting explained: display quality, sound and vibration, how to change the language, save your progress, restore purchases and get support.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/mob-holdout-settings-guide.jpg" length="104669" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Your Mob Holdout raid squad: all nine units, training and your Capo</title>
+      <link>https://www.astosstudio.com/news/mob-holdout-raid-squad/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/mob-holdout-raid-squad/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>The Mob Holdout squad guide: all nine raid units and when they unlock, the best raid units to pick, training, your Capo, the air strike and the divisions.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/mob-holdout-raid-squad.jpg" length="128049" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Mob Holdout raid defense: how to protect your estate from city raids</title>
+      <link>https://www.astosstudio.com/news/mob-holdout-raid-defense/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/mob-holdout-raid-defense/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Mob Holdout raid defense explained: when you can be raided, the Defense tab, outposts, mines and the trap lane, shields, what you lose, revenge and replays.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/mob-holdout-raid-defense.jpg" length="119762" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Grenade, freeze bomb and steel plate: the Mob Holdout items guide</title>
+      <link>https://www.astosstudio.com/news/mob-holdout-items-guide/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/mob-holdout-items-guide/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>What the grenade, freeze bomb and steel plate do in Mob Holdout, when to use each one, how to get more of them and where items are switched off.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/mob-holdout-items-guide.jpg" length="119672" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Mob Holdout glossary: every term explained, from Capo to trophies</title>
+      <link>https://www.astosstudio.com/news/mob-holdout-glossary/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/mob-holdout-glossary/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Mob Holdout terms explained: what a Capo is, shards, estate rank, evolutions, Iron and Heroic, night watch, shields, trophies, divisions, revenge and more.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/mob-holdout-glossary.jpg" length="124639" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Endless mode in Mob Holdout: how threat works and how to last longer</title>
+      <link>https://www.astosstudio.com/news/mob-holdout-endless-mode/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/mob-holdout-endless-mode/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>How Endless mode in Mob Holdout works: one stream of enemies, threat rising every 30 seconds, bosses, elite enemies, your record and tips to last longer.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/mob-holdout-endless-mode.jpg" length="123874" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Mob Holdout story and districts: 24 districts and the fight for the city</title>
+      <link>https://www.astosstudio.com/news/mob-holdout-districts-and-story/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/mob-holdout-districts-and-story/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>The Mob Holdout story and districts: all 24 districts, how to conquer and invest, the story of Don Corvino and the Capos, and where to find each chapter.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/mob-holdout-districts-and-story.jpg" length="121981" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Mob Holdout just passed 1,000 downloads</title>
+      <link>https://www.astosstudio.com/news/mob-holdout-1000-downloads/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/mob-holdout-1000-downloads/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Mob Holdout: Mafia Defense passed 1,000 downloads today. A thank you, what we changed in the last week because of your feedback, and what comes next.</description>
+      <enclosure url="https://www.astosstudio.com/assets/mh/og-mob-holdout.jpg" length="106640" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Making Orbit Fuse: from a prototype called Baanspringer to the stores</title>
+      <link>https://www.astosstudio.com/news/making-orbit-fuse/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/making-orbit-fuse/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>How we made Orbit Fuse: picked from a round of prototypes, named in December 2026, launched on iPhone and Android, then reworked after player feedback.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/making-orbit-fuse.jpg" length="73528" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Why a mafia setting works for a tower defense game</title>
+      <link>https://www.astosstudio.com/news/mafia-tower-defense-game/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/mafia-tower-defense-game/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>A mafia tower defense game built around rival families, a neon noir city, your estate, Capos and families of players: the design choices behind Mob Holdout.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/mafia-tower-defense-game.jpg" length="146061" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>How we make mobile games: from prototype to patch notes</title>
+      <link>https://www.astosstudio.com/news/how-we-make-mobile-games/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/how-we-make-mobile-games/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>How a small studio makes mobile games: prototypes, testing on many screens, updates without waiting for the store, listening to players, languages and privacy.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/how-we-make-mobile-games.jpg" length="129039" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Games by AstosStudio: Mob Holdout and Orbit Fuse</title>
+      <link>https://www.astosstudio.com/news/astosstudio-games/</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/news/astosstudio-games/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>News</category>
+      <description>Games by AstosStudio, the small studio from the Netherlands: Mob Holdout: Mafia Defense and Orbit Fuse. What they are, who they suit and where to get them.</description>
+      <enclosure url="https://www.astosstudio.com/assets/news/astosstudio-games.jpg" length="125762" type="image/jpeg"/>
     </item>
     <item>
       <title>Orbit Fuse tips: 8 ways to land more planets and beat your record</title>

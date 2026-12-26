@@ -6,59 +6,83 @@
     <description>News, guides and patch notes from AstosStudio, the independent studio behind Mob Holdout: Mafia Defense.</description>
     <language>en</language>
     <atom:link href="https://www.astosstudio.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 +0100</lastBuildDate>
     <image>
       <url>https://www.astosstudio.com/apple-touch-icon.png</url>
       <title>AstosStudio: news and patch notes</title>
       <link>https://www.astosstudio.com/news/</link>
     </image>
     <item>
-      <title>Orbit Fuse v33: Loose ends</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v33</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v33</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Orbit Fuse v39: Version 1.1.5</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v39</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v39</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The picture also stays sharp when Low Power Mode comes on in the middle of a session.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Buying Remove ads from the ad break: if the store does not answer, your choices come back by themselves instead of leaving you waiting.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A run is also kept when the app is closed right after you leave it.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; An aim guide for your first landings: a dotted line shows where your ship will fly, and it lights up the moment your shot will land.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; A calmer climb to 100 points: fuses burn a little longer, and every planet pulls you in when you fly close by.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Planets shrink more slowly: they only reach their smallest size at planet 100.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Orbit Fuse v32: Nothing gets lost</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v32</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v32</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Mob Holdout 0.49: Version 1.0.13</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-49</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-49</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Leaving a run with Pause and Home now counts it: your score, your record and what you collected are kept, also when the app closes while you are away.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The picture no longer turns blurry on an iPhone in Low Power Mode.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Opened the game without a connection? Videos for Continue and other extras now come back on their own once you are online.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A system window on “Tap to start” no longer sends you to the pause screen.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The daily gift can no longer be claimed by accident while its video is loading.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Home waits while a video is loading, so a video never plays for nothing.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Version 1.0.13 is out on the App Store and Google Play. New players get the faster start from the very first launch.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Orbit Fuse v31: Tap means go</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v31</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v31</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Mob Holdout 0.48: A much faster start</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-48</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-48</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Nothing moves until you tap: the ship now waits for you on “Tap to start” and after a pause.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Once you know the game, Play starts your run right away.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Coins now sit on the line of a great shot, so going for a coin no longer costs you the landing.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; After a pause, the ship no longer keeps circling while the fuse stands still.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The game starts much faster, especially on simpler phones: languages, the 3D city and sounds now load when they are needed, not all at the start.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; New players no longer wait for the server before their first fight begins.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Orbit Fuse v30: Videos that start when you tap</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v30</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v30</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Orbit Fuse v35: Version 1.1.4</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v35</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v35</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Reward videos start more reliably on slow connections. If a video is still loading, the game waits a moment instead of saying there is no ad.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A small text mix-up on the button after a bonus video.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Everything from the latest updates is now built into the app, so new players have it from their very first run.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Orbit Fuse v29: Fair ad breaks and daily gifts</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v29</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v29</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <title>Orbit Fuse v34: Steady picture</title>
+      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v34</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v34</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Ad breaks now come at the end of a run, never right after you tap Play.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; At an ad break, you choose: watch a video and play 10 minutes without ads, or take the regular ad. The buttons say exactly what happens.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Every video you choose to watch skips your next ad break.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Daily gift: a gift waits for you every day you come back.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Short on coins for a skin? Get coins with a video, or try the skin for a few runs first.&lt;/li&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; See how close you are to your next skin, on the home screen and after every run.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On slower phones the picture no longer turns blurry for a moment every half minute.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; What you just earned or unlocked is also kept when the app is closed right away.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>Orbit Fuse v28: Version 1.1.3</title>
-      <link>https://www.astosstudio.com/patch-notes/orbit-fuse/#v28</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/orbit-fuse/#v28</guid>
+      <title>Mob Holdout 0.47: A calmer first fight</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-47</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-47</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; In your very first fight, the first upgrade choice now comes in wave 2, the choices come less often, and the screen shows just three cards.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The leaderboard now shows the real top 50 of every tab, plus your own place.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.46: Version 1.0.12</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-46</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-46</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Version 1.0.12 is out on the App Store and Google Play. New players get the smoother game and the fixes below from the very first launch.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.45: Lighter on simpler phones</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-45</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-45</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Android phones with a simpler graphics chip now get a lighter picture by themselves, so the game no longer freezes on them.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The first video is now loaded after your first fight instead of while the game starts, which makes the start smoother.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Another hiccup while signing in no longer starts you on a new, empty account.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Challenging a friend now uses the latest leaderboard.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The shop no longer opens on top of the Family VIP screen.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Mob Holdout 0.44: Steadier when things go wrong</title>
+      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-44</link>
+      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-44</guid>
       <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;New:&lt;/b&gt; Want a nudge? Say yes and you get a little note when you haven’t played for a day. Switch it off anytime in Settings.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; New players jump straight into their first run, with the gentler start, from the very first launch.&lt;/li&gt;&lt;/ul&gt;</description>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; If the server has a hiccup while the game starts, the game now keeps trying instead of carrying on without it.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The question for your name after the first fight no longer gets pushed away by the daily bonus.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The leaderboard recovers by itself after an error.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Messages and banners stay visible with Reduce motion on.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A City raid now wraps itself up in time, so it always counts.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Mob Holdout 0.43: Nothing goes missing</title>
@@ -67,30 +91,6 @@
       <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
       <category>Patch notes</category>
       <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; A hiccup while signing in no longer starts you on a new, empty account.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; Skins, achievements and records that could go missing while the game loads now stay where they are.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; The city now opens with the camera in the right place.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The menu runs more smoothly.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Video buttons only take a rest after two tries that fail, and only for a short while.&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Mob Holdout 0.42: Smoother on more phones</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-42</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-42</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; If videos never work on your device, the video buttons now rest for a while and tell you why, instead of making you tap again and again.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Phones with less memory get a lighter 3D city, so the game runs more smoothly.&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Mob Holdout 0.41: A safety net after missions</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-41</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-41</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; On Android, the back button could close the game while an offer was open. Now it only closes that window.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fixed:&lt;/b&gt; If the menu ever stays empty after a mission, your home screen now comes back by itself.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Buttons in Family show a spinner while the server is working, so you know your tap arrived.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; The festival fight has no more waves: a clock and a threat that keeps rising, with the festival boss and other bosses taking turns.&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Mob Holdout 0.40: Your first missions at double speed</title>
-      <link>https://www.astosstudio.com/patch-notes/mob-holdout/#v0-40</link>
-      <guid isPermaLink="true">https://www.astosstudio.com/patch-notes/mob-holdout/#v0-40</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Patch notes</category>
-      <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; Missions 1, 2 and 3 now play at 2× speed for everyone, so you get through your first missions quicker.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Improved:&lt;/b&gt; After you choose your name, your city appears faster.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>What is a lane defense game? The genre explained, with Mob Holdout</title>
@@ -143,7 +143,7 @@
       <guid isPermaLink="true">https://www.astosstudio.com/news/orbit-fuse-beginners-guide/</guid>
       <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
       <category>News</category>
-      <description>Orbit Fuse for beginners: how your first run starts, why nothing moves until you tap, how the gentle first planets help you, and how to earn your first medal.</description>
+      <description>Orbit Fuse for beginners: how your first run starts, why nothing moves until you tap, how the aim guide and the gentle first planets help you, and how to earn your first medal.</description>
       <enclosure url="https://www.astosstudio.com/assets/news/orbit-fuse-beginners-guide.jpg" length="68865" type="image/jpeg"/>
     </item>
     <item>

@@ -39,6 +39,7 @@
 .rows li > * { position: relative; }
 .rows small { display: block; color: var(--muted); font-size: 0.8rem; }
 .rows b { font-variant-numeric: tabular-nums; }
+.hint { margin: -0.6rem 0 1rem; color: var(--muted); font-size: 0.9rem; }
 .empty { color: var(--muted); margin: 0; }
 .gate { max-width: 26rem; }
 .gate label { display: block; font-weight: 600; margin-bottom: 0.5rem; }
@@ -92,6 +93,9 @@
       <div class="panel"><h2>Waar ze vandaan komen</h2><ul class="rows" id="refs"></ul></div>
       <div class="panel"><h2>Apparaten</h2><ul class="rows" id="devices"></ul></div>
       <div class="panel"><h2>Talen</h2><ul class="rows" id="langs"></ul></div>
+      <div class="panel"><h2>Tikken naar de winkels</h2><ul class="rows" id="taps"></ul></div>
+      <div class="panel"><h2>Pagina’s met de meeste tikken</h2><ul class="rows" id="tappages"></ul></div>
+      <div class="panel"><h2>Hoe ver mensen scrollen</h2><p class="hint">Van alle bezoekers die de pagina openden: hoeveel de helft zagen, en hoeveel het einde.</p><ul class="rows" id="depth"></ul></div>
     </div>
     <div class="foot">
       <span id="updated"></span>
@@ -221,6 +225,11 @@
     if (/t\.co$|x\.com$|twitter\.com$/.test(host)) return "X";
     return host;
   }
+  function tapName(k) {
+    var p = k.split(":"), game = p[0] === "mh" ? "Mob Holdout" : "Orbit Fuse";
+    if (p[1] === "close") return game + ": balk weggeklikt";
+    return game + ": " + (p[1] === "ios" ? "App Store" : "Google Play") + (p[2] === "bar" ? " via de balk" : " via een knop");
+  }
   function merge(list, label) {
     var m = {};
     list.forEach(function (r) { var k = label(r.k); m[k] = (m[k] || 0) + r.n; });
@@ -235,7 +244,7 @@
       li.style.setProperty("--w", Math.max(4, Math.round(r.n / max * 100)) + "%");
       var name = document.createElement("span"); name.textContent = r.label || r.k;
       if (sub && r.sub) { var s = document.createElement("small"); s.textContent = r.sub; name.appendChild(s); }
-      var b = document.createElement("b"); b.textContent = fmt(r.n);
+      var b = document.createElement("b"); b.textContent = r.text || fmt(r.n);
       li.appendChild(name); li.appendChild(b); el.appendChild(li);
     });
   }
@@ -262,6 +271,12 @@
     rows($("refs"), merge(s.refs || [], source));
     rows($("devices"), (s.devices || []).map(function (r) { return { k: r.k, n: r.n, label: DEVICES[r.k] || r.k }; }));
     rows($("langs"), merge(s.langs || [], function (k) { return LANGS[k] || k; }));
+    rows($("taps"), (s.taps || []).map(function (r) { return { k: r.k, n: r.n, label: tapName(r.k) }; }));
+    rows($("tappages"), (s.tap_pages || []).map(function (r) { return { k: r.k, n: r.n, label: PAGES[r.k] || r.k, sub: r.k }; }), true);
+    rows($("depth"), (s.depth || []).filter(function (r) { return r.d["0"]; }).map(function (r) {
+      var all = r.d["0"], pct = function (k) { return Math.min(100, Math.round((r.d[k] || 0) / all * 100)); };
+      return { k: r.k, n: all, label: PAGES[r.k] || r.k, sub: r.k + " · " + fmt(all) + " gemeten", text: pct("50") + "% / " + pct("100") + "%" };
+    }), true);
     $("updated").textContent = "Bijgewerkt om " + new Date().toLocaleTimeString("nl-NL", { hour: "2-digit", minute: "2-digit" }) + ". Ververst elke minuut.";
   }
   function load() {

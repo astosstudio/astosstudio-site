@@ -226,8 +226,10 @@ document.querySelectorAll(".g-clip[data-clip]").forEach(function (a) {
     if (navigator.doNotTrack === "1" || navigator.globalPrivacyControl === true || navigator.webdriver) return;
     if (/bot|crawl|spider|slurp|preview|headless|lighthouse/i.test(navigator.userAgent)) return;
     try { if (localStorage.getItem("astos-no-count") === "1") return; } catch (e) {}
-    var ref = "";
-    try { if (document.referrer) { var h = new URL(document.referrer).hostname.toLowerCase().replace(/^www\./, ""); if (h && h !== "astosstudio.com") ref = h; } } catch (e) {}
+    var ref = "", own = false;
+    try { if (document.referrer) { var h = new URL(document.referrer).hostname.toLowerCase().replace(/^www\./, ""); if (h && h !== "astosstudio.com") ref = h; own = h === "astosstudio.com"; } } catch (e) {}
+    var c = new URLSearchParams(location.search).get("c") || "";
+    if (!own && /^[a-z0-9-]{1,20}$/.test(c)) ref = "c." + c;
     var w = Math.min(screen.width, screen.height);
     var device = w < 600 ? "phone" : (matchMedia("(pointer: coarse)").matches && w < 1100 ? "tablet" : "desktop");
     fetch("https://cknpnmkmtjtoaibxdubh.supabase.co/rest/v1/rpc/site_track", {
@@ -239,5 +241,6 @@ document.querySelectorAll(".g-clip[data-clip]").forEach(function (a) {
 })();
 </script>
 <script src="/assets/page-count.js?v=20261228" defer></script>
+<script src="/assets/channel.js?v=20261231" defer></script>
 </body>
 </html>

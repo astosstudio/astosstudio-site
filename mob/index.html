@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get Mob Holdout – free on iPhone and Android</title>
+<meta name="description" content="Hold your street. Stop the mob. Get Mob Holdout free on the App Store and Google Play.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#111833">
+<meta property="og:site_name" content="AstosStudio">
+<meta property="og:title" content="Mob Holdout – free on iPhone and Android">
+<meta property="og:description" content="Hold your street. Stop the mob.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.astosstudio.com/assets/mh/og-mob-holdout.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/mh/get-hero.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* Which store comes first: the class is set before anything is drawn, so nothing jumps. Without it (computer) both badges show. */
+(function () {
+  var ua = navigator.userAgent, h = document.documentElement;
+  if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) h.className = "phone ios";
+  else if (/Android/.test(ua)) h.className = "phone android";
+})();
+</script>
+<style>
+/* Downloadpagina voor bezoekers uit TikTok, Instagram, YouTube en Facebook (1 jan 2027): een scherm, zonder menu. Alleen Engels.
+   Eigen stijl en geen site.css, zodat hij snel laadt. Het kanaal uit ?c= komt via channel.js in de winkellinks.
+   De winkelknoppen zijn de originele badges: niet aanpassen. Google eist dat zijn badge nooit kleiner is dan die van Apple,
+   daarom is de andere winkel op een telefoon een tekstlink. Geen target="_blank": dat doet in de browser van apps soms niets. */
+@font-face { font-family: "Archivo"; font-weight: 400 900; font-stretch: 62% 125%; font-display: swap; src: url("/assets/archivo.woff2") format("woff2"); }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: #070A16; }
+body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: #070A16; color: #EEF1FA; font-family: "Archivo", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; line-height: 1.4; }
+img { display: block; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid #FFC23D; outline-offset: 3px; border-radius: 10px; }
+
+/* De balk met Get (klasse app-bar: page-count.js telt een tik hier apart van de grote knop) */
+.app-bar { display: none; position: sticky; top: 0; z-index: 2; align-items: center; gap: .7rem; padding: calc(.55rem + env(safe-area-inset-top, 0px)) calc(.9rem + env(safe-area-inset-right, 0px)) .55rem calc(.9rem + env(safe-area-inset-left, 0px)); background: #111833; border-bottom: 1px solid #2F3A66; text-decoration: none; }
+.app-bar img { width: 44px; height: 44px; border-radius: 10px; flex: none; }
+.app-bar .who { flex: 1; min-width: 0; font-size: .82rem; line-height: 1.25; color: #A6AFC9; }
+.app-bar b { display: block; font-size: 1rem; color: #EEF1FA; }
+.app-bar .get { flex: none; display: flex; align-items: center; min-height: 36px; padding: 0 1.25rem; border-radius: 999px; background: #EEF1FA; color: #070A16; font-weight: 800; }
+.ios .app-bar.for-ios, .android .app-bar.for-android { display: flex; }
+
+main { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 0 1.25rem; text-align: center; overflow: hidden; }
+/* Het beeld is breed: het vult wat er boven het logo over is, met het hele figuur in het midden, op elke schermhoogte */
+.hero { flex: 1 1 0; min-height: 0; width: calc(100% + 2.5rem); max-width: none; margin-bottom: -1.9rem; object-fit: cover; object-position: 50% 0; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
+.copy { position: relative; z-index: 1; width: 100%; max-width: 26rem; display: flex; flex-direction: column; align-items: center; }
+h1 { margin: 0; }
+h1 img { width: min(16rem, 66vw, 31vh); height: auto; }
+.line { margin: .35rem 0 0; font-size: 1.15rem; font-weight: 700; text-wrap: balance; }
+.free { margin: .15rem 0 0; color: #A6AFC9; font-size: .95rem; }
+.stores { margin-top: 1rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem; }
+.stores a { display: block; }
+.b-ios img { width: 180px; height: 60px; }
+/* Google levert de badge met een doorzichtige rand (41 van de 646 x 250 pixels): die valt hier buiten de maat, het bestand blijft zoals het is */
+.b-android { width: 202px; height: 60px; overflow: hidden; border-radius: 9px; }
+.b-android img { width: 231px; height: 89.4px; margin: -14.7px 0 0 -14.7px; max-width: none; }
+.phone .b-ios img { width: 227px; height: 76px; }
+.phone .b-android { width: 242px; height: 72px; }
+.phone .b-android img { width: 277px; height: 107.2px; margin: -17.6px 0 0 -17.6px; }
+.ios .b-android, .android .b-ios, .other, .qr { display: none; }
+.other { min-height: 44px; align-items: center; padding: 0 .75rem; color: #C3CAE0; font-size: .95rem; }
+.ios .other.for-android, .android .other.for-ios { display: inline-flex; }
+
+footer { position: relative; z-index: 1; padding: .2rem 1.25rem calc(.7rem + env(safe-area-inset-bottom, 0px)); text-align: center; color: #98A2BF; font-size: .8rem; }
+footer nav a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 .6rem; }
+footer p { margin: 0 auto; max-width: 34rem; font-size: .69rem; line-height: 1.35; }
+@media (max-height: 560px) { .phone .b-ios img { width: 180px; height: 60px; } .phone .b-android { width: 202px; height: 60px; } .phone .b-android img { width: 231px; height: 89.4px; margin: -14.7px 0 0 -14.7px; } .stores { margin-top: .6rem; } .line { font-size: 1.05rem; } }
+
+/* Computer, en een telefoon op zijn kant: beeld links, de rest rechts */
+@media (orientation: landscape) and (min-width: 560px) {
+  main { flex-direction: row; justify-content: center; gap: clamp(1.5rem, 5vw, 4rem); padding-block: 1rem; }
+  .hero { flex: none; margin: 0; width: min(44vw, 26rem); height: auto; max-height: 72vh; aspect-ratio: 1; border-radius: 28px; -webkit-mask-image: none; mask-image: none; }
+  .copy { width: auto; }
+}
+@media (min-width: 760px) {
+  html:not(.phone) .qr { display: flex; align-items: center; gap: .9rem; margin: 1.5rem 0 0; text-align: left; color: #C3CAE0; font-size: .95rem; }
+  .qr img { width: 112px; height: 112px; border-radius: 10px; }
+}
+</style>
+</head>
+<body>
+<a class="app-bar for-ios" href="https://apps.apple.com/app/id6835410212?pt=129743271&amp;ct=site-mob&amp;mt=8" aria-label="Get Mob Holdout on the App Store"><img src="/assets/mh/icon.webp" width="44" height="44" alt=""><span class="who"><b>Mob Holdout</b>Free on the App Store</span><span class="get">Get</span></a>
+<a class="app-bar for-android" href="https://play.google.com/store/apps/details?id=com.astosstudio.mobholdout&amp;referrer=utm_source%3Dastosstudio.com%26utm_medium%3Dwebsite%26utm_campaign%3Dmob" aria-label="Get Mob Holdout on Google Play"><img src="/assets/mh/icon.webp" width="44" height="44" alt=""><span class="who"><b>Mob Holdout</b>Free on Google Play</span><span class="get">Get</span></a>
+<main>
+  <img class="hero" src="/assets/mh/get-hero.webp" width="1400" height="702" alt="">
+  <div class="copy">
+    <h1><img src="/assets/mh/logo.webp" width="720" height="347" alt="Mob Holdout"></h1>
+    <p class="line">Hold your street. Stop the mob.</p>
+    <p class="free">Free to play</p>
+    <div class="stores">
+      <a class="b-ios" href="https://apps.apple.com/app/id6835410212?pt=129743271&amp;ct=site-mob&amp;mt=8"><img src="/assets/stores/app-store.svg" width="180" height="60" alt="Download on the App Store"></a>
+      <a class="b-android" href="https://play.google.com/store/apps/details?id=com.astosstudio.mobholdout&amp;referrer=utm_source%3Dastosstudio.com%26utm_medium%3Dwebsite%26utm_campaign%3Dmob"><img src="/assets/stores/google-play.png" width="646" height="250" alt="Get it on Google Play"></a>
+    </div>
+    <a class="other for-android" href="https://play.google.com/store/apps/details?id=com.astosstudio.mobholdout&amp;referrer=utm_source%3Dastosstudio.com%26utm_medium%3Dwebsite%26utm_campaign%3Dmob">Android phone? Get it on Google Play</a>
+    <a class="other for-ios" href="https://apps.apple.com/app/id6835410212?pt=129743271&amp;ct=site-mob&amp;mt=8">iPhone or iPad? Get it on the App Store</a>
+    <p class="qr"><img src="/assets/mh/qr-mob.svg" width="112" height="112" alt="QR code to this page">Scan with your phone<br>to get the game.</p>
+  </div>
+</main>
+<footer>
+  <nav aria-label="Legal"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
+  <p>App Store and the Apple logo are trademarks of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+</footer>
+<script>
+/* Page views, counted without cookies and without storing your IP address. See /privacy/. */
+(function () {
+  try {
+    if (location.hostname !== "www.astosstudio.com") return;
+    if (navigator.doNotTrack === "1" || navigator.globalPrivacyControl === true || navigator.webdriver) return;
+    if (/bot|crawl|spider|slurp|preview|headless|lighthouse/i.test(navigator.userAgent)) return;
+    try { if (localStorage.getItem("astos-no-count") === "1") return; } catch (e) {}
+    var ref = "", own = false;
+    try { if (document.referrer) { var h = new URL(document.referrer).hostname.toLowerCase().replace(/^www\./, ""); if (h && h !== "astosstudio.com") ref = h; own = h === "astosstudio.com"; } } catch (e) {}
+    var c = new URLSearchParams(location.search).get("c") || "";
+    if (!own && /^[a-z0-9-]{1,20}$/.test(c)) ref = "c." + c;
+    var w = Math.min(screen.width, screen.height);
+    var device = w < 600 ? "phone" : (matchMedia("(pointer: coarse)").matches && w < 1100 ? "tablet" : "desktop");
+    fetch("https://cknpnmkmtjtoaibxdubh.supabase.co/rest/v1/rpc/site_track", {
+      method: "POST", keepalive: true, credentials: "omit", referrerPolicy: "no-referrer",
+      headers: { "Content-Type": "application/json", "apikey": "sb_publishable_icTGZDW0YhR2ifZ92ALdWw_pDsPKAIY" },
+      body: JSON.stringify({ p_path: location.pathname, p_ref: ref || null, p_lang: (navigator.language || "").slice(0, 12) || null, p_device: device })
+    }).catch(function () {});
+  } catch (e) {}
+})();
+</script>
+<script src="/assets/page-count.js?v=20261228" defer></script>
+<script src="/assets/channel.js?v=20261231" defer></script>
+</body>
+</html>
